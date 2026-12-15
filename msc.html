@@ -58,6 +58,7 @@
 
     body {
       background-color: var(--bg-washi);
+      /* 繪本和紙微點底紋（純色圓點、無色階漸層） */
       background-image: radial-gradient(var(--paper-dot) 1.5px, transparent 1.5px);
       background-size: 24px 24px;
       color: var(--ink);
@@ -143,6 +144,7 @@
       100% { transform: rotate(0deg); }
     }
 
+    /* 日期切換彈跳動畫 */
     @keyframes bouncyCard {
       0% {
         opacity: 0.4;
@@ -217,6 +219,7 @@
 
     /* ==========================================
        無障礙：支援「減少動態效果」(prefers-reduced-motion)
+       以及頁面手動切換減少動態模式
        ========================================== */
     @media (prefers-reduced-motion: reduce) {
       *, ::before, ::after {
@@ -246,6 +249,7 @@
       <!-- 品牌小標誌 -->
       <a href="#hero" class="flex items-center gap-2 shrink-0 group" aria-label="回到首頁">
         <div class="w-9 h-9 rounded-xl bg-coral border-[3px] border-ink flex items-center justify-center shadow-[2px_2px_0px_#3E3A39] group-hover:bg-yamabuki">
+          <!-- 船錨繪本小圖示 -->
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="5" r="3" fill="#FFFCF6"/>
             <line x1="12" y1="22" x2="12" y2="8"/>
@@ -258,7 +262,7 @@
         </div>
       </a>
 
-      <!-- 導覽錨點清單 -->
+      <!-- 導覽錨點清單（手機可橫向滑動） -->
       <nav aria-label="主要區塊導覽" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
         <a href="#hero" class="ehon-pill bg-washi hover:bg-yamabuki px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">🏠 首頁</a>
         <a href="#cruise-card" class="ehon-pill bg-washi hover:bg-aqua px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">🚢 船班</a>
@@ -281,7 +285,7 @@
     </div>
   </header>
 
-  <!-- 主要內容容器 -->
+  <!-- 主要內容容器（手機優先設計，最大寬度 768px 居中呈現繪本手冊感） -->
   <main class="max-w-3xl mx-auto px-4 pb-20 space-y-10">
 
     <!-- ==========================================
@@ -310,9 +314,10 @@
           </p>
         </div>
 
-        <!-- 手繪風 SVG 首頁主插圖 -->
+        <!-- 手繪風 SVG 首頁主插圖：MSC 榮耀號、沖繩風獅爺、海浪與海鷗 -->
         <div class="ehon-box-sm bg-aqua p-3 sm:p-4 mb-6 overflow-hidden">
           <svg viewBox="0 0 680 310" class="w-full h-auto block" role="img" aria-label="MSC榮耀號郵輪航行在沖繩碧海藍天與風獅爺揮手的繪本插圖">
+            <!-- 溫暖山吹黃太陽 -->
             <g class="anim-sun" style="transform-origin: 580px 65px;">
               <circle cx="580" cy="65" r="34" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
               <line x1="580" y1="16" x2="580" y2="6" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
@@ -323,46 +328,60 @@
               <line x1="615" y1="100" x2="623" y2="108" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
               <line x1="615" y1="30" x2="623" y2="22" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
               <line x1="545" y1="100" x2="537" y2="108" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
+              <!-- 太陽笑臉 -->
               <circle cx="570" cy="62" r="2.8" fill="#3E3A39"/>
               <circle cx="590" cy="62" r="2.8" fill="#3E3A39"/>
               <path d="M573 72 Q580 78 587 72" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-linecap="round"/>
             </g>
 
+            <!-- 雲朵 1 (左) -->
             <g class="anim-bob">
               <path d="M65 80 H155 A18 18 0 0 0 155 46 A24 24 0 0 0 112 34 A22 22 0 0 0 70 48 A16 16 0 0 0 65 80 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
             </g>
 
+            <!-- 雲朵 2 (中右) -->
             <g class="anim-wave">
               <path d="M375 65 H450 A15 15 0 0 0 450 38 A20 20 0 0 0 412 28 A18 18 0 0 0 380 40 A14 14 0 0 0 375 65 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
             </g>
 
+            <!-- 海鷗 -->
             <path d="M235 52 Q245 40 255 52 Q265 40 275 52" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M295 72 Q302 63 310 72 Q318 63 325 72" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 
+            <!-- 遠方沖繩翠綠小島與燈塔 -->
             <g>
               <path d="M490 230 Q545 165 615 230 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
               <path d="M565 230 Q605 185 655 230 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+              <!-- 白色小燈塔 -->
               <rect x="540" y="160" width="14" height="32" rx="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
               <path d="M537 160 H557 L547 147 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
             </g>
 
+            <!-- 慶祝跨年煙火/星星點綴 -->
             <g class="anim-bob">
               <path d="M195 95 L200 107 L212 112 L200 117 L195 129 L190 117 L178 112 L190 107 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
               <circle cx="485" cy="115" r="6" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
               <circle cx="85" cy="128" r="5" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
             </g>
 
+            <!-- 主角：MSC Bellissima 榮耀號大型郵輪 -->
             <g class="anim-ship">
+              <!-- 煙囪 (MSC 標誌性煙囪) -->
               <path d="M165 110 L180 72 H225 L232 110 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
               <rect x="174" y="80" width="52" height="12" fill="#3E3A39"/>
+              <!-- 煙囪冒出的可愛雲朵泡泡 -->
               <circle cx="155" cy="62" r="9" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
               <circle cx="136" cy="54" r="6" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
 
+              <!-- 亞利桑那水上樂園珊瑚粉滑水道 -->
               <path d="M125 135 Q105 102 140 96 Q162 94 150 135" fill="none" stroke="#F2A497" stroke-width="9" stroke-linecap="round"/>
               <path d="M125 135 Q105 102 140 96 Q162 94 150 135" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
 
+              <!-- 頂層甲板艙房 (Deck 15-18) -->
               <rect x="140" y="110" width="215" height="28" rx="10" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+              <!-- 中層陽台艙房 (Deck 10-14) -->
               <rect x="115" y="135" width="275" height="32" rx="10" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+              <!-- 船艙窗戶與珊瑚粉/山吹黃裝飾帶 -->
               <rect x="130" y="146" width="240" height="10" rx="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
               <circle cx="165" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
               <circle cx="190" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
@@ -372,6 +391,7 @@
               <circle cx="290" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
               <circle cx="315" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
 
+              <!-- 船頭可愛沖繩風獅爺 (Shisa) 揮手迎接 -->
               <g transform="translate(365, 92)">
                 <polygon points="4,18 10,4 18,16" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
                 <polygon points="30,16 38,4 44,18" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
@@ -385,9 +405,12 @@
                 <rect x="15" y="33" width="18" height="7" rx="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.2"/>
               </g>
 
+              <!-- 船身主體 (Hull) -->
               <path d="M90 165 H445 L410 232 H112 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+              <!-- 船底珊瑚粉吃水線 -->
               <path d="M104 205 H424 L410 232 H112 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
 
+              <!-- 船身舷窗與 MSC 榮耀號字樣牌 -->
               <rect x="150" y="175" width="145" height="22" rx="8" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
               <text x="222" y="191" text-anchor="middle" fill="#3E3A39" font-size="13" font-weight="bold" font-family="Huninn, sans-serif">MSC BELLISSIMA</text>
               <circle cx="325" cy="186" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
@@ -395,11 +418,13 @@
               <circle cx="375" cy="186" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
             </g>
 
+            <!-- 前景繪本波浪層 1 -->
             <g class="anim-wave">
               <path d="M-20 230 Q25 212 70 230 T160 230 T250 230 T340 230 T430 230 T520 230 T610 230 T700 230 V315 H-20 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
               <path d="M-20 244 Q25 226 70 244 T160 244 T250 244 T340 244 T430 244 T520 244 T610 244 T700 244 V315 H-20 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
             </g>
 
+            <!-- 海面跳躍的小海豚與扶桑花 -->
             <g transform="translate(465, 248)">
               <circle cx="20" cy="20" r="14" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
               <circle cx="20" cy="20" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
@@ -410,7 +435,7 @@
           </svg>
         </div>
 
-        <!-- 出發倒數計時器 -->
+        <!-- 出發倒數計時器 (2026/12/28 18:00 啟航) -->
         <div class="ehon-box-sm bg-paper p-4 sm:p-5 text-center">
           <div class="flex items-center justify-center gap-2 mb-3">
             <span class="inline-block w-3 h-3 rounded-full bg-coral border-2 border-ink"></span>
@@ -509,7 +534,7 @@
           <!-- 5天停靠港明細小表格 -->
           <div class="space-y-2.5">
             <h3 class="text-sm sm:text-base font-bold flex items-center gap-1.5 mb-2">
-              <span>⚓</span> 每日停靠港口與岸上觀光巴士時間
+              <span>⚓</span> 每日停靠港口與預計抵離時間（以船上最終公告為準）
             </h3>
             <div class="grid grid-cols-1 sm:grid-cols-5 gap-2.5">
               <div class="ehon-box-sm bg-yamabuki p-3 text-center">
@@ -520,7 +545,7 @@
               <div class="ehon-box-sm bg-aqua p-3 text-center">
                 <div class="text-xs font-bold">Day 2・12/29(二)</div>
                 <div class="text-base font-bold my-1">🏖️ 宮古島</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">共乘巴士 10:00-17:00</div>
+                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">08:00 - 18:00</div>
               </div>
               <div class="ehon-box-sm bg-coral p-3 text-center">
                 <div class="text-xs font-bold">Day 3・12/30(三)</div>
@@ -530,7 +555,7 @@
               <div class="ehon-box-sm bg-wakatake p-3 text-center">
                 <div class="text-xs font-bold">Day 4・12/31(四)</div>
                 <div class="text-base font-bold my-1">🐮 石垣島</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">共乘巴士 10:30-17:30</div>
+                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">09:00 - 19:00</div>
               </div>
               <div class="ehon-box-sm bg-paper p-3 text-center">
                 <div class="text-xs font-bold">Day 5・01/01(五)</div>
@@ -544,19 +569,17 @@
           <div class="mt-5 ehon-box-sm bg-paper p-3.5">
             <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
               <span class="text-xs sm:text-sm font-bold flex items-center gap-1.5">
-                <span>📝</span> 我們的登船與岸上共乘巴士備忘（點擊可直接修改儲存）：
+                <span>📝</span> 我們的登船梯次／接駁車／包車聯絡備忘（點擊可直接修改儲存）：
               </span>
               <span id="transportSaveBadge" class="text-xs bg-wakatake px-2.5 py-0.5 ehon-pill font-bold hidden">✓ 已儲存</span>
             </div>
             <textarea
               id="customTransportNote"
-              rows="3"
+              rows="2"
               oninput="saveTransportNote()"
               class="w-full bg-washi border-[2.5px] border-ink rounded-xl p-2.5 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/30"
-              placeholder="輸入您的接駁與岸上觀光備忘..."
-            >預訂號碼：73476850｜房號：13069｜12/28 報到開放時間 13:30（基隆港西岸碼頭）
-• 宮古島共乘巴士（10:00-17:00）：含中文導遊、行車中保險；不含景點門票（如西南纜車自費）與個人餐費。
-• 石垣島共乘巴士（10:30-17:30）：含中文導遊、行車中保險；不含景點門票（如八重山民俗村自費）與個人餐費。</textarea>
+              placeholder="例如：12/28 11:30 台北車站搭台鐵至基隆站｜宮古島包車司機：田中先生｜石垣島金城燒肉已預約 12:30"
+            >預訂號碼：73476850｜房號：13069｜12/28 報到開放時間 13:30（基隆港西岸碼頭）｜登船請備妥護照正本、護照影本2份、紙本船票與行李條！</textarea>
           </div>
         </div>
       </div>
@@ -620,10 +643,8 @@
                 基隆港登船・探索榮耀大道與啟航派對
               </h3>
               <p id="daySummary" class="text-xs sm:text-sm font-bold leading-relaxed">
-                13:30 報到開放後帶著愉快心情登上 17.2 萬噸海上宮殿（房號 13069）！漫步 96 公尺 LED 天幕「榮耀大道」，在甲板吹海風欣賞港都夕陽。
+                13:30 報到開放後帶著愉快心情登上 17.2 萬噸海上宮殿！漫步 96 公尺 LED 天幕「榮耀大道」，在甲板吹海風欣賞港都夕陽。
               </p>
-              <!-- 岸上共乘巴士服務資訊卡（僅宮古島與石垣島顯示） -->
-              <div id="dayBusNotice" class="hidden ehon-box-sm bg-washi p-2.5 text-xs font-bold space-y-1"></div>
             </div>
             <!-- 當日專屬手繪 SVG 插圖容器 -->
             <div id="daySvgContainer" class="md:col-span-5 ehon-box-sm bg-washi p-2 flex items-center justify-center">
@@ -699,7 +720,7 @@
           <input
             type="text"
             id="newTodoInput"
-            placeholder="新增您的專屬待辦或購物清單（例：MaxValu 超市買零食、邊銀食堂辣油）..."
+            placeholder="新增您的專屬待辦或伴手禮清單（例：買邊銀食堂石垣島辣油）..."
             class="flex-1 bg-washi border-[3px] border-ink rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/20"
           />
           <button type="submit" class="ehon-btn bg-wakatake hover:bg-yamabuki px-4 py-2 text-xs sm:text-sm font-bold shrink-0">
@@ -753,7 +774,7 @@
           </div>
         </div>
 
-        <!-- 我們的艙房與用餐梯次小卡 -->
+        <!-- 我們的艙房與用餐梯次小卡（可自行記錄並儲存至 localStorage） -->
         <div class="ehon-box-sm bg-washi p-4">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
             <h4 class="text-sm sm:text-base font-bold flex items-center gap-1.5">
@@ -781,7 +802,7 @@
           </div>
         </div>
 
-        <!-- 榮耀號 4 大必玩亮點 -->
+        <!-- 榮耀號 4 大必玩亮點（繪本四色卡片） -->
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <div class="ehon-box-sm bg-coral p-4">
             <div class="flex items-center justify-between mb-1.5">
@@ -930,30 +951,25 @@ git push -u origin main</pre>
         <path d="M8 112 Q40 102 72 112 T136 112 T200 112 T252 112 V142 H8 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
       </svg>`,
 
-      // Day 2: 宮古島・伊良部大橋、海龜與西南纜車
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="宮古島伊良部大橋與西南纜車插圖">
+      // Day 2: 宮古島・伊良部大橋、海龜與雪鹽霜淇淋
+      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="宮古島伊良部大橋與海龜雪鹽霜淇淋插圖">
         <rect x="8" y="8" width="244" height="134" rx="12" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-        <!-- 纜車索道 -->
-        <line x1="145" y1="16" x2="246" y2="52" stroke="#3E3A39" stroke-width="2.5"/>
-        <g class="anim-ship" transform="translate(182, 26)">
-          <line x1="16" y1="4" x2="16" y2="16" stroke="#3E3A39" stroke-width="2.5"/>
-          <rect x="4" y="16" width="24" height="18" rx="5" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-          <rect x="8" y="20" width="16" height="7" rx="2" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2"/>
-        </g>
-        <!-- 宮古藍大海 -->
         <path d="M8 92 Q50 84 92 92 T176 92 T252 92 V142 H8 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-        <!-- 伊良部大橋拱形 -->
         <path d="M12 92 Q95 45 185 92" fill="none" stroke="#3E3A39" stroke-width="4" stroke-linecap="round"/>
         <path d="M12 98 Q95 51 185 98" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
         <line x1="60" y1="76" x2="60" y2="95" stroke="#3E3A39" stroke-width="3"/>
         <line x1="95" y1="69" x2="95" y2="92" stroke="#3E3A39" stroke-width="3"/>
         <line x1="130" y1="76" x2="130" y2="95" stroke="#3E3A39" stroke-width="3"/>
-        <!-- 可愛綠蠵龜 -->
         <g class="anim-bob" transform="translate(55, 102)">
           <ellipse cx="28" cy="16" rx="20" ry="13" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
           <circle cx="52" cy="14" r="8" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
           <circle cx="54" cy="12" r="2" fill="#3E3A39"/>
           <path d="M18 6 L28 16 L38 6" fill="none" stroke="#3E3A39" stroke-width="2.5"/>
+        </g>
+        <g class="anim-ship" transform="translate(188, 32)">
+          <polygon points="12,48 28,88 44,48" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+          <circle cx="28" cy="42" r="16" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
+          <path d="M16 32 Q28 14 40 32 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
         </g>
       </svg>`,
 
@@ -980,26 +996,20 @@ git push -u origin main</pre>
         </g>
       </svg>`,
 
-      // Day 4: 石垣島川平灣玻璃船、米嚕米嚕鹽冰淇淋＆跨年煙火
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="石垣島川平灣玻璃船與鹽冰淇淋跨年插圖">
+      // Day 4: 石垣島川平灣玻璃船、石垣牛＆跨年煙火
+      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="石垣島川平灣玻璃船與跨年煙火插圖">
         <rect x="8" y="8" width="244" height="134" rx="12" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
         <path d="M8 95 Q70 85 130 95 T252 95 V142 H8 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-        <g class="anim-sun" style="transform-origin: 48px 42px;">
-          <circle cx="48" cy="42" r="16" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-dasharray="6 4"/>
-          <circle cx="48" cy="42" r="7" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
+        <g class="anim-sun" style="transform-origin: 62px 45px;">
+          <circle cx="62" cy="45" r="18" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-dasharray="6 4"/>
+          <circle cx="62" cy="45" r="8" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
         </g>
-        <!-- 鹽冰淇淋插圖 -->
-        <g class="anim-bob" transform="translate(202, 46)">
-          <polygon points="8,36 20,66 32,36" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
-          <circle cx="20" cy="30" r="12" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="20" cy="18" r="9" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-        <rect x="148" y="16" width="90" height="26" rx="10" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-        <text x="193" y="34" text-anchor="middle" fill="#3E3A39" font-size="13" font-weight="bold" font-family="Huninn, sans-serif">2026➔2027</text>
+        <rect x="150" y="20" width="88" height="28" rx="10" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
+        <text x="194" y="39" text-anchor="middle" fill="#3E3A39" font-size="14" font-weight="bold" font-family="Huninn, sans-serif">2026➔2027</text>
         <g class="anim-ship">
-          <path d="M68 88 H178 L163 112 H83 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M81 64 H165 L158 88 H88 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <rect x="105" y="94" width="36" height="10" rx="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
+          <path d="M75 88 H185 L170 112 H90 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M88 64 H172 L165 88 H95 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
+          <rect x="112" y="94" width="36" height="10" rx="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
         </g>
       </svg>`,
 
@@ -1019,7 +1029,7 @@ git push -u origin main</pre>
     ];
 
     // ------------------------------------------
-    // 2. 5天4夜完整行程資料庫
+    // 2. 5天4夜完整行程資料庫 (預訂 #73476850・房號 #13069・報到 13:30)
     // ------------------------------------------
     const itineraryData = [
       {
@@ -1029,7 +1039,6 @@ git push -u origin main</pre>
         tabColor: "bg-coral",
         title: "基隆港登船・探索榮耀大道與啟航派對",
         summary: "13:30 報到開放後帶著愉快心情登上 17.2 萬噸海上宮殿（房號 13069）！漫步 96 公尺 LED 天幕「榮耀大道」，在甲板吹海風欣賞港都夕陽。",
-        busNotice: "",
         events: [
           {
             time: "13:00",
@@ -1083,60 +1092,59 @@ git push -u origin main</pre>
       },
       {
         dayLabel: "Day 2 ・ 2026/12/29 (週二)",
-        weatherTag: "🚍 共乘巴士 10:00-17:00",
+        weatherTag: "🏖️ 08:00-18:00 停靠宮古島",
         bannerBg: "bg-aqua",
         tabColor: "bg-aqua",
-        title: "宮古島共乘巴士一日遊・跨海大橋與碧海白沙",
-        summary: "搭乘 10:00–17:00 岸上觀光共乘巴士暢遊宮古島！沿途欣賞伊良部大橋絕景、登牧山展望台、逛 MaxValu 超市、漫步前濱海灘與體驗西南纜車。",
-        busNotice: "🚍 【共乘巴士 10:00–17:00】含：中文導遊、行車中保險 ｜ 不含：景點門票（如西南纜車自費）＆ 個人餐費",
+        title: "宮古島跳島・邂逅奇蹟「宮古藍」海景",
+        summary: "早晨緩緩駛入宮古島平良港！踏上被譽為東洋第一白沙灘的「與那霸前濱」，馳騁伊良部大橋，品嚐濃郁雪鹽霜淇淋。",
         events: [
           {
-            time: "10:00",
-            title: "共乘巴士集合出發 ➔ 伊良部大橋車上導覽（約 10 分鐘）",
-            desc: "請務必攜帶「船卡」與「護照影本」下船集合搭乘共乘巴士（含中文導遊、行車中保險）。駛過全長 3,540 公尺的伊良部大橋，聆聽中文導遊介紹兩側療癒的宮古藍海景！",
-            transport: "🚍 共乘巴士",
+            time: "08:00",
+            title: "抵達宮古島平良港・辦理岸上觀光下船",
+            desc: "請務必攜帶「船卡」與「護照影本 1 份」及日本入境卡依序下船，開啟夢幻宮古藍一日遊。",
+            transport: "🚢 郵輪靠岸",
+            transportColor: "bg-aqua",
+            mustGo: false
+          },
+          {
+            time: "09:30",
+            title: "與那霸前濱海灘 (Yonaha Maehama Beach)",
+            desc: "綿延 7 公里的純白細緻沙灘與漸層透明的「宮古藍」海水交織，被譽為東洋第一美海灘，隨手拍都像明信片！",
+            transport: "🚕 包車 / 計程車",
             transportColor: "bg-yamabuki",
             mustGo: true
           },
           {
-            time: "第 2 站",
-            title: "牧山展望臺（停留約 40 分鐘）",
-            desc: "位於伊良部島最高處，以候鳥「灰面鷲」展翅為造型的展望台，可將伊良部大橋與宮古島本島的壯闊海景一覽無遺。",
-            transport: "🚍 共乘巴士",
+            time: "11:00",
+            title: "伊良部大橋海上兜風 ＆ 牧山展望台",
+            desc: "穿越全長 3,540 公尺的日本最長免費跨海大橋，彷彿開車飛馳在果凍海面上，登展望台俯瞰壯闊海景。",
+            transport: "🚕 跨海兜風",
             transportColor: "bg-yamabuki",
             mustGo: true
           },
           {
-            time: "第 3 站",
-            title: "MaxValu 超市購物 ＆ 自由午餐（停留約 120 分鐘）",
-            desc: "充足的 2 小時自由時間！可在此自由享用午餐（個人餐費自理），並盡情採買日本零食、飲料、沖繩限定伴手禮與日用品。",
-            transport: "🛒 超市購物",
+            time: "12:30",
+            title: "宮古牛燒肉／古謝宮古蕎麥麵 ＆ 雪鹽霜淇淋",
+            desc: "午餐品嚐入口即化的宮古牛或道地沖繩宮古そば；甜點必吃「雪鹽製鹽所」鹹甜交織的雪鹽霜淇淋灑上繽紛調味鹽！",
+            transport: "🍦 美食巡禮",
             transportColor: "bg-wakatake",
             mustGo: true
           },
           {
-            time: "第 4 站",
-            title: "前濱海灘風景區（停留約 40 分鐘）",
-            desc: "造訪被譽為東洋第一美的「與那霸前濱海灘」，綿延細膩的純白沙灘與漸層果凍藍海水交織，超適合散步拍照！",
-            transport: "🚍 共乘巴士",
+            time: "15:00",
+            title: "砂山海灘海蝕拱門 ＆ 唐吉訶德宮古島店採買",
+            desc: "造訪天然海蝕洞秘境沙灘，回程順道逛藥妝與宮古島限定黑糖、雪鹽金楚糕伴手禮。",
+            transport: "🚌 岸上包車",
             transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "第 5 站",
-            title: "西南纜車（自費單程・約 40 分鐘）",
-            desc: "可自費搭乘宮古島人氣「西南纜車 (The Shigira Lift Ocean Sky)」，從空中俯瞰如寶石般閃耀的珊瑚礁海岸線。",
-            transport: "🚠 自費纜車",
-            transportColor: "bg-coral",
             mustGo: false
           },
           {
             time: "17:00",
-            title: "港口歡送 ＆ 返回 MSC 榮耀號登船",
-            desc: "共乘巴士於 17:00 左右返抵港口並熱情歡送，刷船卡回到溫暖郵輪（房號 13069），晚間享用豐盛晚餐與劇院表演！",
+            title: "返回平良港碼頭登船（18:00 準時啟航）",
+            desc: "最遲請於啟航前 1 小時回到船上。晚間可換上優雅服飾，在施華洛世奇水晶旋梯拍攝紀念美照！",
             transport: "🚢 郵輪航行",
             transportColor: "bg-aqua",
-            mustGo: false
+            mustGo: true
           }
         ]
       },
@@ -1147,7 +1155,6 @@ git push -u origin main</pre>
         tabColor: "bg-yamabuki",
         title: "沖繩那霸・波上宮海景神社與國際通血拼",
         summary: "郵輪停靠交通超便利的那霸港！早上參拜懸崖上的波上宮、巡禮首里城守禮門，下午在國際通與百貨盡情採買美食與伴手禮。",
-        busNotice: "",
         events: [
           {
             time: "07:00",
@@ -1201,52 +1208,59 @@ git push -u origin main</pre>
       },
       {
         dayLabel: "Day 4 ・ 2026/12/31 (週四・跨年夜)",
-        weatherTag: "🚍 共乘巴士 10:30-17:30",
+        weatherTag: "🎆 09:00-19:00 石垣島＋海上跨年",
         bannerBg: "bg-wakatake",
         tabColor: "bg-wakatake",
-        title: "石垣島共乘巴士巡禮・川平灣絕景＆跨年倒數派對",
-        summary: "2026 最後一天搭乘 10:30–17:30 共乘巴士玩遍石垣島！逛公設市場吃美食、賞米其林三星川平灣、吃米嚕米嚕鹽冰淇淋配無敵海景，夜晚迎接 2027 跨年！",
-        busNotice: "🚍 【共乘巴士 10:30–17:30】含：中文導遊、行車中保險 ｜ 不含：景點門票（如八重山民俗村自費）＆ 個人餐費",
+        title: "石垣島川平灣絕景・炭火石垣牛＆跨年倒數派對",
+        summary: "2026 最後一天在米其林三星景點「川平灣」搭玻璃船賞珊瑚，大啖頂級石垣牛燒肉！夜晚在榮耀號上迎接 2027 跨年倒數狂歡！",
         events: [
           {
-            time: "10:30",
-            title: "石垣港共乘巴士出發 ➔ 公設市場 ＋ 自行用餐（約 120 分鐘）",
-            desc: "10:30 搭乘共乘巴士（含中文導遊、行車中保險）前往熱鬧的石垣市公設市場周邊！停留 2 小時自由享用石垣牛、八重山麵等午餐（個人餐費自理）與逛街。",
-            transport: "🚍 共乘巴士",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "第 2 站",
-            title: "川平灣 (Kabira Bay)（停留約 60 分鐘）",
-            desc: "榮獲《米其林綠色指南》三星最高評價的絕美海灣！翡翠綠海水清澈見底，漫步白沙灘或自費搭乘玻璃底船賞珊瑚。",
-            transport: "🚍 共乘巴士",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "第 3 站",
-            title: "八重山民俗村（自費門票・停留約 50 分鐘）",
-            desc: "重現琉球赤瓦古民家聚落與傳統文化，想入園體驗三線琴演奏或與可愛松鼠猴互動的旅客可於現場自費購票參觀。",
-            transport: "🎟️ 自費景點",
-            transportColor: "bg-coral",
+            time: "09:00",
+            title: "抵達石垣島新港碼頭",
+            desc: "上午 9 點抵達八重山群島主島「石垣島」，準備展開自然絕景與和牛美食之旅。",
+            transport: "🚢 郵輪靠岸",
+            transportColor: "bg-aqua",
             mustGo: false
           },
           {
-            time: "第 4 站",
-            title: "米嚕米嚕 (MiruMiru) 鹽冰淇淋 ＋ 無敵海景（停留約 30 分鐘）",
-            desc: "石垣島必吃人氣牧場義式冰淇淋！點一球濃郁香醇的石垣島鹽冰淇淋，坐在小山丘草地上遠眺竹富島與漸層大海。",
-            transport: "🍦 必吃甜點",
-            transportColor: "bg-aqua",
+            time: "10:00",
+            title: "川平灣 (Kabira Bay) 搭乘玻璃底船",
+            desc: "榮獲《米其林綠色指南》三星最高評價！翡翠綠海水清澈見底，搭乘玻璃船近距離欣賞五彩珊瑚礁與小丑魚。",
+            transport: "🚕 包車 / 巴士",
+            transportColor: "bg-yamabuki",
             mustGo: true
           },
           {
-            time: "第 5 站",
-            title: "超市區購物（停留約 60 分鐘）➔ 17:30 返回港口登船",
-            desc: "把握下船最後 1 小時在石垣島超市區採買限定伴手禮與零食，17:30 準時返回石垣港登船，準備享用跨年大餐！",
-            transport: "🛒 超市購物",
+            time: "12:30",
+            title: "極品石垣牛炭火燒肉午餐（金城燒肉／石垣屋）",
+            desc: "來到石垣島絕對不能錯過的夢幻和牛！大理石般油花在炭火上滋滋作響，每一口都是幸福滋味。",
+            transport: "🚕 岸上包車",
+            transportColor: "bg-yamabuki",
+            mustGo: true
+          },
+          {
+            time: "14:45",
+            title: "玉取崎展望台看海 或 民俗村松鼠猴互動",
+            desc: "登高眺望太平洋與東海交會的漸層海灣，或前往石垣島鍾乳洞、八重山民俗村體驗三線琴文化。",
+            transport: "🚕 岸上包車",
+            transportColor: "bg-yamabuki",
+            mustGo: false
+          },
+          {
+            time: "16:15",
+            title: "石垣公設市場 ＆ 730交叉口採買「邊銀食堂辣油」",
+            desc: "把握最後岸上採買時光！必買香氣迷人的石垣島辣油、黑糖花生與海鹽點心。",
+            transport: "🚶 市區漫步",
             transportColor: "bg-wakatake",
             mustGo: true
+          },
+          {
+            time: "17:30",
+            title: "返回石垣港登船（19:00 啟航返台）",
+            desc: "告別沖繩群島，晚上享用豐盛跨年大餐；記得在睡前將整理好的托運行李貼條放置房門外（或明早自行攜帶下船）。",
+            transport: "🚢 郵輪返航",
+            transportColor: "bg-aqua",
+            mustGo: false
           },
           {
             time: "22:30",
@@ -1265,7 +1279,6 @@ git push -u origin main</pre>
         tabColor: "bg-coral",
         title: "2027 元旦海上第一道曙光・返抵溫暖的家",
         summary: "在太平洋海面上迎接 2027 年元旦日出！享用完郵輪早餐後緩緩駛入基隆港，帶著滿滿的沖繩三島回憶與戰利品平安返家。",
-        busNotice: "",
         events: [
           {
             time: "06:15",
@@ -1310,7 +1323,7 @@ git push -u origin main</pre>
       { id: "c1", category: "證件財務", text: "護照正本（效期需滿 6 個月以上，2027/07 後到期）", done: false },
       { id: "c2", category: "證件財務", text: "護照個人資料頁 A4 影本 2 份（岸上觀光必備！）", done: false },
       { id: "c3", category: "證件財務", text: "紙本郵輪船票（預訂 #73476850）＆ 行李條（房號 13069）", done: false },
-      { id: "c4", category: "證件財務", text: "綁定船卡用之信用卡（Visa / Master / JCB）＋ 日幣現金（含餐費與自費門票）", done: false },
+      { id: "c4", category: "證件財務", text: "綁定船卡用之信用卡（Visa / Master / JCB）＋ 日幣現金", done: false },
       { id: "c5", category: "郵輪生活", text: "牙刷、牙膏、室內拖鞋、梳子（郵輪環保不主動提供）", done: false },
       { id: "c6", category: "郵輪生活", text: "白色派對服裝 1 套 ＆ 船長之夜正式晚宴服裝", done: false },
       { id: "c7", category: "郵輪生活", text: "泳衣、泳帽、防滑拖鞋（亞利桑那水上樂園＆溫水池）", done: false },
@@ -1318,7 +1331,7 @@ git push -u origin main</pre>
       { id: "c9", category: "郵輪生活", text: "無防突波/無延長線功能之轉接頭（嚴禁帶延長線與熨斗）", done: false },
       { id: "c10", category: "郵輪生活", text: "手機先下載《MSC for Me》App（登船後連船內Wi-Fi預約大秀）", done: false },
       { id: "c11", category: "岸上觀光", text: "日本 3~4 日 eSIM 或漫遊網卡（宮古島、那霸、石垣島使用）", done: false },
-      { id: "c12", category: "岸上觀光", text: "大型折疊購物袋（MaxValu 與石垣島超市區採買戰利品必備！）", done: false }
+      { id: "c12", category: "岸上觀光", text: "防風薄外套、太陽眼鏡、晴雨兩用摺疊傘、好走的鞋", done: false }
     ];
 
     // 狀態管理
@@ -1356,15 +1369,6 @@ git push -u origin main</pre>
       document.getElementById('dayWeatherTag').textContent = day.weatherTag;
       document.getElementById('dayTitle').textContent = day.title;
       document.getElementById('daySummary').textContent = day.summary;
-
-      const busNoticeEl = document.getElementById('dayBusNotice');
-      if (day.busNotice) {
-        busNoticeEl.textContent = day.busNotice;
-        busNoticeEl.classList.remove('hidden');
-      } else {
-        busNoticeEl.classList.add('hidden');
-      }
-
       document.getElementById('daySvgContainer').innerHTML = dayIllustrations[index];
 
       const timelineList = document.getElementById('timelineList');
@@ -1443,7 +1447,7 @@ git push -u origin main</pre>
     // ------------------------------------------
     // 6. 可打勾待辦清單 (Checklist + LocalStorage)
     // ------------------------------------------
-    const STORAGE_KEY_TODO = 'msc_2026_ehon_todos_v3';
+    const STORAGE_KEY_TODO = 'msc_2026_ehon_todos_v2';
 
     function loadChecklist() {
       try {
@@ -1575,8 +1579,8 @@ git push -u origin main</pre>
     // ------------------------------------------
     // 7. 船班備忘與艙房資訊 LocalStorage 自動記憶
     // ------------------------------------------
-    const STORAGE_KEY_TRANSPORT = 'msc_2026_ehon_transport_v3';
-    const STORAGE_KEY_CABIN = 'msc_2026_ehon_cabin_v3';
+    const STORAGE_KEY_TRANSPORT = 'msc_2026_ehon_transport_v2';
+    const STORAGE_KEY_CABIN = 'msc_2026_ehon_cabin_v2';
 
     function saveTransportNote() {
       try {
@@ -1684,8 +1688,7 @@ git push -u origin main</pre>
     }
 
     function downloadSingleHtml() {
-      const fullHtml = '<!DOCTYPE html>
-' + document.documentElement.outerHTML;
+      const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
       const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
