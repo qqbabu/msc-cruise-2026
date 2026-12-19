@@ -1,1716 +1,719 @@
-<!DOCTYPE html>
-<html lang="zh-Hant-TW">
+<!doctype html>
+<html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>2026-2027 MSC 榮耀號跨年郵輪之旅｜宮古島・那霸・石垣島 5天4夜繪本手冊</title>
-  <!-- Google Fonts: Huninn (粉圓體) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            washi: '#FFFCF6',
-            ink: '#3E3A39',
-            coral: '#F2A497',
-            yamabuki: '#F6D27A',
-            aqua: '#A8D3E6',
-            wakatake: '#B9DAA5',
-            paper: '#F7F2E7'
-          },
-          fontFamily: {
-            huninn: ['"Huninn"', '"jf-openhuninn"', '"Zen Maru Gothic"', '"PingFang TC"', '"Microsoft JhengHei"', 'sans-serif']
-          }
-        }
-      }
-    }
-  </script>
-  <style>
-    /* ==========================================
-       日系繪本風核心設計系統（純平塗、無漸層、3px墨灰粗框）
-       ========================================== */
-    :root {
-      --bg-washi: #FFFCF6;
-      --ink: #3E3A39;
-      --coral: #F2A497;
-      --yamabuki: #F6D27A;
-      --aqua: #A8D3E6;
-      --wakatake: #B9DAA5;
-      --paper-dot: #EAE2D3;
-    }
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>MSC 榮耀號 · 12/28–1/1 沖繩跳島之旅</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#fdf6e9; --paper2:#fffaf0; --card:#fffdf7; --ink:#3d3a34; --ink2:#7a7264;
+  --line:#3d3a34; --coral:#f28b82; --coral-d:#d96a61; --sea:#7fc8bc; --sea-d:#4a9a8c;
+  --sky:#a8d8ea; --sun:#f7d08a; --lav:#c9b8e8; --pink:#f6c6d3; --mint:#bfe3c6;
+  --shadow:0 3px 0 rgba(61,58,52,.9);
+  --navbg:#fff6e3;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --paper:#23211d; --paper2:#2a2823; --card:#2f2c26; --ink:#f0e9da; --ink2:#b8ae9c;
+    --line:#e8dfca; --coral:#e87a70; --coral-d:#f09a92; --sea:#5fae9f; --sea-d:#8fd0c2;
+    --sky:#5b8aa6; --sun:#e5bc6e; --lav:#9a86c4; --pink:#c48a9c; --mint:#7fae8a;
+    --shadow:0 3px 0 rgba(0,0,0,.55); --navbg:#33302a;
+  }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; color:var(--ink);
+  font-family:"Noto Sans TC",system-ui,sans-serif; font-size:15px; line-height:1.65;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(247,208,138,.18) 0 90px, transparent 91px),
+    radial-gradient(circle at 88% 8%, rgba(168,216,234,.22) 0 70px, transparent 71px),
+    repeating-linear-gradient(0deg, transparent 0 3px, rgba(61,58,52,.016) 3px 4px),
+    var(--paper);
+  padding-bottom:calc(104px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;min-height:36px}
+h1,h2,h3{font-family:"Noto Serif TC",serif;margin:0;line-height:1.3}
+.wrap{max-width:880px;margin:0 auto;padding:18px 16px 8px}
+.panel{display:none}
+.panel.on{display:block;animation:fade .35s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+/* ---------- hero ---------- */
+.hero{
+  position:relative;border:2.5px solid var(--line);border-radius:26px;overflow:hidden;
+  background:linear-gradient(180deg,#bfe6f2 0%,#dff2f0 52%,#a8dccd 52.2%,#7fc8bc 100%);
+  box-shadow:var(--shadow);
+}
+@media (prefers-color-scheme:dark){.hero{background:linear-gradient(180deg,#33566b 0%,#3d6b66 52%,#2f5f56 52.2%,#26504a 100%)}}
+.hero svg.scene{display:block;width:100%;height:auto}
+.sun-rays{transform-origin:688px 92px;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.cloud-a{animation:drift 11s ease-in-out infinite alternate}
+.cloud-b{animation:drift 15s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translateX(-16px)}to{transform:translateX(20px)}}
+.plane{animation:fly 13s linear infinite}
+@keyframes fly{0%{transform:translate(-90px,6px)}55%{transform:translate(430px,-16px)}100%{transform:translate(920px,4px)}}
+.boat{animation:bob 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-.4deg)}50%{transform:translateY(-5px) rotate(.5deg)}}
+.wave{animation:wave 5s ease-in-out infinite alternate}
+.wave2{animation-duration:7s;animation-direction:alternate-reverse}
+@keyframes wave{from{transform:translateX(-12px)}to{transform:translateX(12px)}}
+.rainlayer{position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s}
+.hero[data-weather="rain"] .rainlayer{opacity:1}
+.hero[data-weather="rain"] .sungrp{opacity:.15}
+.hero[data-weather="cloud"] .sungrp{opacity:.35}
+.hero[data-weather="cloud"] .cloud-a,.hero[data-weather="cloud"] .cloud-b{animation-duration:6s}
+.sungrp{transition:opacity .4s}
+.rainlayer i{position:absolute;top:-14%;width:3px;height:34px;border-radius:3px;background:rgba(90,150,200,.75);transform:rotate(14deg);animation:fall 1s linear infinite}
+@keyframes fall{to{transform:translate(-46px,560px) rotate(14deg)}}
+.hero-cap{position:absolute;left:14px;bottom:12px;right:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between}
+.wx-switch{display:flex;gap:6px;background:rgba(255,250,240,.92);border:2px solid var(--line);border-radius:999px;padding:4px}
+.wx-switch button{border:0;background:transparent;border-radius:999px;padding:4px 13px;font-weight:700;font-size:13px;color:#3d3a34}
+.wx-switch button[aria-pressed="true"]{background:var(--coral);color:#fff}
+.wx-note{background:rgba(255,250,240,.92);border:2px solid var(--line);border-radius:999px;padding:5px 13px;font-size:12.5px;font-weight:700;color:#3d3a34}
 
-    html {
-      scroll-behavior: smooth;
-      font-family: 'Huninn', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
-      background-color: var(--bg-washi);
-      color: var(--ink);
-    }
+.title-block{text-align:center;padding:24px 6px 6px}
+.route-line{display:flex;justify-content:center;align-items:center;gap:7px;flex-wrap:wrap;font-weight:700;font-size:13.5px;color:var(--ink2)}
+.route-line b{color:var(--ink)}
+.route-line .dot{width:7px;height:7px;border-radius:50%;background:var(--coral);border:1.5px solid var(--line)}
+h1{font-size:clamp(27px,6vw,40px);font-weight:900;letter-spacing:.04em;margin:8px 0 4px}
+.subtitle{color:var(--ink2);font-size:14px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0 6px}
+.fact{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 8px;text-align:center;box-shadow:var(--shadow)}
+.fact .k{font-size:11.5px;color:var(--ink2);font-weight:700;letter-spacing:.12em}
+.fact .v{font-family:"Noto Serif TC",serif;font-weight:900;font-size:17px}
+.fact:nth-child(1){background:color-mix(in srgb,var(--pink) 45%,var(--card))}
+.fact:nth-child(2){background:color-mix(in srgb,var(--sky) 45%,var(--card))}
+.fact:nth-child(3){background:color-mix(in srgb,var(--sun) 45%,var(--card))}
+.fact:nth-child(4){background:color-mix(in srgb,var(--mint) 45%,var(--card))}
+@media(max-width:560px){
+  .facts{grid-template-columns:repeat(2,1fr)}
+  h1{font-size:25px}
+  .hero-cap{left:9px;right:9px;bottom:9px;flex-wrap:nowrap}
+  .wx-note{font-size:11px;padding:4px 9px;line-height:1.4}
+  .wx-switch{padding:3px;flex:none}
+  .wx-switch button{padding:3px 10px;font-size:12.5px;min-height:32px}
+}
 
-    body {
-      background-color: var(--bg-washi);
-      /* 繪本和紙微點底紋（純色圓點、無色階漸層） */
-      background-image: radial-gradient(var(--paper-dot) 1.5px, transparent 1.5px);
-      background-size: 24px 24px;
-      color: var(--ink);
-      overflow-x: hidden;
-      padding-top: 72px;
-    }
+h2.sec{font-size:21px;font-weight:900;margin:26px 0 4px;display:flex;align-items:center;gap:10px}
+h2.sec::after{content:"";flex:1;border-top:2.5px dashed color-mix(in srgb,var(--ink) 35%,transparent)}
+.sec-sub{color:var(--ink2);font-size:13px;margin:0 0 12px}
 
-    /* 3px 墨灰粗線框與平塗硬陰影 */
-    .ehon-box {
-      background-color: var(--bg-washi);
-      border: 3px solid var(--ink);
-      border-radius: 24px;
-      box-shadow: 4px 4px 0px var(--ink);
-    }
+/* day overview cards */
+.daycards{display:grid;gap:12px}
+@media(min-width:640px){.daycards{grid-template-columns:1fr 1fr}}
+.daycard{
+  text-align:left;width:100%;background:var(--card);border:2.5px solid var(--line);border-radius:20px;
+  padding:14px 16px;box-shadow:var(--shadow);display:flex;gap:14px;align-items:flex-start;
+}
+.daycard:active{transform:translateY(2px);box-shadow:0 1px 0 rgba(61,58,52,.9)}
+.daybadge{flex:none;width:52px;height:52px;border-radius:15px;border:2px solid var(--line);display:grid;place-items:center;font-family:"Noto Serif TC",serif;font-weight:900;font-size:15px;line-height:1.15;text-align:center}
+.daycard h3{font-size:17px}
+.daycard p{margin:2px 0 0;font-size:13px;color:var(--ink2)}
+.chip{display:inline-block;border:1.8px solid var(--line);border-radius:999px;padding:1px 10px;font-size:12px;font-weight:700;margin-top:7px;background:var(--paper2)}
+.chip.charter{background:var(--coral);color:#fff}
+.chip.sea{background:color-mix(in srgb,var(--sea) 55%,var(--card))}
 
-    .ehon-box-sm {
-      background-color: var(--bg-washi);
-      border: 3px solid var(--ink);
-      border-radius: 16px;
-      box-shadow: 3px 3px 0px var(--ink);
-    }
+/* ---------- itinerary ---------- */
+.dates{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;scrollbar-width:none}
+.dates::-webkit-scrollbar{display:none}
+.datebtn{
+  flex:none;border:2.5px solid var(--line);background:var(--card);border-radius:16px;padding:7px 14px;
+  text-align:center;box-shadow:var(--shadow);line-height:1.35;min-width:76px;
+}
+.datebtn .d{font-family:"Noto Serif TC",serif;font-weight:900;font-size:16px;display:block}
+.datebtn .w{font-size:12px;color:var(--ink2);font-weight:700}
+.datebtn[aria-pressed="true"]{background:var(--coral);color:#fff;transform:translateY(-2px)}
+.datebtn[aria-pressed="true"] .w{color:#ffe9e6}
+.day-head{background:var(--card);border:2.5px solid var(--line);border-radius:20px;padding:14px 18px;box-shadow:var(--shadow);margin-bottom:16px}
+.day-head h3{font-size:20px}
+.day-head p{margin:3px 0 0;color:var(--ink2);font-size:13.5px}
+.timeline{position:relative;margin-left:8px;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:7px;top:10px;bottom:10px;border-left:3px dashed color-mix(in srgb,var(--ink) 40%,transparent)}
+.stop{position:relative;background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:12px 16px;margin-bottom:0;box-shadow:var(--shadow)}
+.stop::before{content:"";position:absolute;left:-27px;top:18px;width:13px;height:13px;border-radius:50%;background:var(--sun);border:2.5px solid var(--line)}
+.stop.anchor::before{background:var(--coral)}
+.stop h4{margin:0;font-size:16.5px;font-family:"Noto Serif TC",serif}
+.stop .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.stop p{margin:6px 0 0;font-size:13.5px;color:var(--ink2)}
+.tag{font-size:12px;font-weight:700;border:1.8px solid var(--line);border-radius:999px;padding:0 9px;background:var(--paper2)}
+.tag.time{background:color-mix(in srgb,var(--sky) 50%,var(--card))}
+.tag.stay{background:color-mix(in srgb,var(--mint) 55%,var(--card))}
+.tag.pay{background:color-mix(in srgb,var(--pink) 60%,var(--card))}
+.leg{display:flex;align-items:center;gap:9px;padding:9px 2px 9px 4px;color:var(--ink2);font-size:13px;font-weight:700}
+.leg .mode{flex:none;border:2px solid var(--line);border-radius:999px;padding:1px 11px;background:color-mix(in srgb,var(--lav) 45%,var(--card));color:var(--ink);font-size:12.5px}
+.leg .mode.charter{background:var(--coral);color:#fff}
+.sleep{margin-top:14px;background:color-mix(in srgb,var(--lav) 32%,var(--card));border:2.5px solid var(--line);border-radius:18px;padding:11px 16px;font-weight:700;box-shadow:var(--shadow)}
+.note{background:color-mix(in srgb,var(--sun) 30%,var(--card));border:2px dashed var(--line);border-radius:16px;padding:10px 15px;font-size:13.5px;margin-top:14px}
 
-    .ehon-btn {
-      border: 3px solid var(--ink);
-      border-radius: 18px;
-      box-shadow: 3px 3px 0px var(--ink);
-      transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.15s ease, background-color 0.15s ease;
-      cursor: pointer;
-      user-select: none;
-    }
+/* ---------- generic lists / forms ---------- */
+.card{background:var(--card);border:2.5px solid var(--line);border-radius:20px;padding:16px;box-shadow:var(--shadow)}
+.todo{border-bottom:2px dashed color-mix(in srgb,var(--ink) 25%,transparent)}
+.todo:last-child{border-bottom:0}
+.todo-row{display:flex;align-items:center;gap:11px;width:100%;background:none;border:0;text-align:left;padding:12px 2px}
+.tick{flex:none;width:26px;height:26px;border-radius:8px;border:2.5px solid var(--line);background:var(--paper2);display:grid;place-items:center;font-weight:900;color:#fff}
+.todo.done .tick{background:var(--sea-d)}
+.todo.done .todo-title{text-decoration:line-through;color:var(--ink2)}
+.todo-title{font-weight:700;flex:1}
+.todo-detail{display:none;padding:0 2px 13px 39px;color:var(--ink2);font-size:13.5px}
+.todo.open .todo-detail{display:block}
+.chev{color:var(--ink2);font-weight:900}
+form.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+form.grid .full{grid-column:1/-1}
+label.f{display:block;font-size:12.5px;font-weight:700;color:var(--ink2)}
+label.f input,label.f select{width:100%;margin-top:4px;border:2px solid var(--line);border-radius:12px;background:var(--paper2);padding:9px 11px;font-size:15px}
+.btn{border:2.5px solid var(--line);border-radius:14px;background:var(--coral);color:#fff;font-weight:900;padding:9px 18px;box-shadow:var(--shadow)}
+.btn:active{transform:translateY(2px);box-shadow:none}
+.btn.ghost{background:var(--card);color:var(--ink)}
+.btn.small{padding:4px 12px;font-size:13px;border-radius:999px;box-shadow:none}
+.total{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.total .amt{font-family:"Noto Serif TC",serif;font-size:28px;font-weight:900}
+.rowitem{display:flex;align-items:center;gap:10px;padding:11px 2px;border-bottom:2px dashed color-mix(in srgb,var(--ink) 25%,transparent)}
+.rowitem:last-child{border-bottom:0}
+.rowitem .grow{flex:1;min-width:0}
+.rowitem .sub{font-size:12.5px;color:var(--ink2)}
+.del{flex:none;border:2px solid var(--line);background:var(--paper2);border-radius:999px;width:36px;height:36px;font-weight:900}
+.empty{text-align:center;color:var(--ink2);padding:20px 8px;font-size:14px}
+.filters{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.filters button{border:2px solid var(--line);background:var(--card);border-radius:999px;padding:4px 14px;font-weight:700;font-size:13px}
+.filters button[aria-pressed="true"]{background:var(--sea);color:#fff}
+.wish-grid{display:grid;gap:11px}
+@media(min-width:640px){.wish-grid{grid-template-columns:1fr 1fr}}
+.wish{background:var(--card);border:2.5px solid var(--line);border-radius:18px;padding:13px 15px;box-shadow:var(--shadow)}
+.wish h4{margin:0;font-family:"Noto Serif TC",serif;font-size:16px}
+.wish p{margin:4px 0 9px;font-size:13px;color:var(--ink2)}
+.wish .acts{display:flex;gap:7px;flex-wrap:wrap}
+.foot{margin-top:28px;text-align:center;color:var(--ink2);font-size:12.5px}
+.foot a{color:var(--sea-d);font-weight:700}
+.session-note{font-size:12.5px;color:var(--ink2);margin-top:10px}
 
-    .ehon-btn:hover {
-      transform: translate(-1px, -1px);
-      box-shadow: 4px 4px 0px var(--ink);
-    }
+/* ---------- bottom nav ---------- */
+nav.bottom{
+  position:fixed;left:50%;transform:translateX(-50%);z-index:50;
+  bottom:calc(12px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+  width:min(560px,calc(100% - 20px));
+  background:var(--navbg);border:2.5px solid var(--line);border-radius:999px;
+  box-shadow:0 4px 0 rgba(61,58,52,.85);display:flex;padding:7px;gap:2px;
+}
+nav.bottom button{
+  flex:1;border:0;background:transparent;border-radius:999px;padding:5px 2px 4px;
+  display:flex;flex-direction:column;align-items:center;gap:2px;font-size:11.5px;font-weight:700;color:var(--ink2);
+}
+nav.bottom .badge{width:34px;height:34px;border-radius:11px;border:2px solid var(--line);display:grid;place-items:center;transition:transform .2s}
+nav.bottom svg{width:19px;height:19px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav.bottom button[aria-selected="true"]{color:var(--ink)}
+nav.bottom button[aria-selected="true"] .badge{background:var(--coral);transform:scale(1.14) rotate(-3deg)}
+nav.bottom button[aria-selected="true"] svg{stroke:#fff}
+.b1{background:color-mix(in srgb,var(--sun) 60%,var(--card))}
+.b2{background:color-mix(in srgb,var(--sky) 60%,var(--card))}
+.b3{background:color-mix(in srgb,var(--mint) 65%,var(--card))}
+.b4{background:color-mix(in srgb,var(--pink) 65%,var(--card))}
+.b5{background:color-mix(in srgb,var(--lav) 55%,var(--card))}
 
-    .ehon-btn:active {
-      transform: translate(2px, 2px);
-      box-shadow: 1px 1px 0px var(--ink);
-    }
-
-    .ehon-pill {
-      border: 2.5px solid var(--ink);
-      border-radius: 9999px;
-    }
-
-    /* 票券鋸齒/虛線分隔線 */
-    .ticket-divider {
-      border-top: 3px dashed var(--ink);
-      position: relative;
-    }
-
-    /* 隱藏捲軸但保留滑動功能 */
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-
-    /* ==========================================
-       繪本插圖輕微動態 & 切換日期彈跳效果
-       ========================================== */
-    @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px) rotate(0deg); }
-      50% { transform: translateY(-6px) rotate(0.8deg); }
-    }
-
-    @keyframes bobGentle {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-4px); }
-    }
-
-    @keyframes waveSlide {
-      0%, 100% { transform: translateX(0px); }
-      50% { transform: translateX(6px); }
-    }
-
-    @keyframes spinSlow {
-      0% { transform: rotate(0deg); }
-      50% { transform: rotate(8deg); }
-      100% { transform: rotate(0deg); }
-    }
-
-    /* 日期切換彈跳動畫 */
-    @keyframes bouncyCard {
-      0% {
-        opacity: 0.4;
-        transform: scale(0.94) translateY(12px);
-      }
-      60% {
-        opacity: 1;
-        transform: scale(1.02) translateY(-4px);
-      }
-      80% {
-        transform: scale(0.99) translateY(2px);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) translateY(0);
-      }
-    }
-
-    .anim-ship {
-      animation: floatSlow 4.2s ease-in-out infinite;
-      transform-origin: center;
-    }
-
-    .anim-bob {
-      animation: bobGentle 3.2s ease-in-out infinite;
-    }
-
-    .anim-wave {
-      animation: waveSlide 3.6s ease-in-out infinite;
-    }
-
-    .anim-sun {
-      animation: spinSlow 5s ease-in-out infinite;
-      transform-origin: center;
-    }
-
-    .anim-bounce-in {
-      animation: bouncyCard 0.48s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
-    }
-
-    /* 自訂打勾框繪本樣式 */
-    .ehon-checkbox {
-      appearance: none;
-      -webkit-appearance: none;
-      width: 26px;
-      height: 26px;
-      border: 3px solid var(--ink);
-      border-radius: 8px;
-      background-color: var(--bg-washi);
-      cursor: pointer;
-      position: relative;
-      flex-shrink: 0;
-      transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.15s ease;
-    }
-
-    .ehon-checkbox:checked {
-      background-color: var(--wakatake);
-      transform: scale(1.06);
-    }
-
-    .ehon-checkbox:checked::after {
-      content: '';
-      position: absolute;
-      left: 6px;
-      top: 2px;
-      width: 8px;
-      height: 14px;
-      border: solid var(--ink);
-      border-width: 0 3px 3px 0;
-      transform: rotate(45deg);
-    }
-
-    /* ==========================================
-       無障礙：支援「減少動態效果」(prefers-reduced-motion)
-       以及頁面手動切換減少動態模式
-       ========================================== */
-    @media (prefers-reduced-motion: reduce) {
-      *, ::before, ::after {
-        animation-duration: 0.01ms !important;
-        animation-iteration-count: 1 !important;
-        transition-duration: 0.01ms !important;
-        scroll-behavior: auto !important;
-      }
-    }
-
-    body.reduce-motion *,
-    body.reduce-motion ::before,
-    body.reduce-motion ::after {
-      animation: none !important;
-      transition: none !important;
-      scroll-behavior: auto !important;
-    }
-  </style>
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition:none!important}
+}
+@media print{
+  nav.bottom,.wx-switch,.btn,form.grid,.filters{display:none!important}
+  body{padding-bottom:0;background:#fff}
+  .panel{display:block!important;page-break-inside:avoid}
+}
+</style>
 </head>
-<body class="min-h-screen selection:bg-yamabuki selection:text-ink">
+<body>
+<main class="wrap">
 
-  <!-- ==========================================
-       1. 頂端固定選單 (Top Fixed Navigation Bar)
-       ========================================== -->
-  <header class="fixed top-0 left-0 right-0 z-50 bg-washi border-b-[3px] border-ink">
-    <div class="max-w-3xl mx-auto px-3 py-2.5 flex items-center justify-between gap-2">
-      <!-- 品牌小標誌 -->
-      <a href="#hero" class="flex items-center gap-2 shrink-0 group" aria-label="回到首頁">
-        <div class="w-9 h-9 rounded-xl bg-coral border-[3px] border-ink flex items-center justify-center shadow-[2px_2px_0px_#3E3A39] group-hover:bg-yamabuki">
-          <!-- 船錨繪本小圖示 -->
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="5" r="3" fill="#FFFCF6"/>
-            <line x1="12" y1="22" x2="12" y2="8"/>
-            <path d="M5 12H2a10 10 0 0 0 20 0h-3"/>
-          </svg>
-        </div>
-        <div class="hidden sm:block leading-tight">
-          <span class="text-sm font-bold block">MSC 榮耀號跨年</span>
-          <span class="text-[11px] bg-yamabuki px-1.5 py-0.5 rounded border-[2px] border-ink">12/28 - 01/01</span>
-        </div>
-      </a>
-
-      <!-- 導覽錨點清單（手機可橫向滑動） -->
-      <nav aria-label="主要區塊導覽" class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5">
-        <a href="#hero" class="ehon-pill bg-washi hover:bg-yamabuki px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">🏠 首頁</a>
-        <a href="#cruise-card" class="ehon-pill bg-washi hover:bg-aqua px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">🚢 船班</a>
-        <a href="#itinerary" class="ehon-pill bg-washi hover:bg-coral px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">🗓️ 每日行程</a>
-        <a href="#checklist" class="ehon-pill bg-washi hover:bg-wakatake px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">☑️ 待辦</a>
-        <a href="#accommodation" class="ehon-pill bg-washi hover:bg-yamabuki px-2.5 py-1 text-xs sm:text-sm whitespace-nowrap font-bold">🛏️ 住宿</a>
-      </nav>
-
-      <!-- 減少動態切換按鈕 & GitHub發布小幫手按鈕 -->
-      <div class="flex items-center gap-1.5 shrink-0">
-        <button id="motionToggleBtn" type="button" onclick="toggleReducedMotion()" class="ehon-pill bg-paper hover:bg-yamabuki px-2.5 py-1 text-xs font-bold flex items-center gap-1" title="切換動態效果（支援無障礙減少動態）">
-          <span id="motionIcon">✨</span>
-          <span id="motionText" class="hidden md:inline">動態開啟</span>
-        </button>
-        <button type="button" onclick="openGithubModal()" class="ehon-pill bg-wakatake hover:bg-yamabuki px-2.5 py-1 text-xs font-bold flex items-center gap-1" title="發佈至 GitHub 網頁教學與下載">
-          <span>🐙</span>
-          <span class="hidden sm:inline">發佈網頁</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <!-- 主要內容容器（手機優先設計，最大寬度 768px 居中呈現繪本手冊感） -->
-  <main class="max-w-3xl mx-auto px-4 pb-20 space-y-10">
-
-    <!-- ==========================================
-         2. 首頁插圖＋標題＋出發倒數 (Hero Section)
-         ========================================== -->
-    <section id="hero" class="pt-4 scroll-mt-20">
-      <div class="ehon-box p-5 sm:p-7 relative overflow-hidden">
-        <!-- 頂部日期與預訂編號標籤 -->
-        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
-          <span class="ehon-pill bg-yamabuki px-3.5 py-1 text-xs sm:text-sm font-bold inline-flex items-center gap-1.5">
-            <span>🎉</span> 2026/12/28 (一) – 2027/01/01 (五) ・ 5天4夜
-          </span>
-          <span class="ehon-pill bg-aqua px-3 py-1 text-xs font-bold">
-            預訂號碼 #73476850・房號 #13069
-          </span>
-        </div>
-
-        <!-- 主標題與副標題 -->
-        <div class="text-center space-y-2 mb-5">
-          <h1 class="text-2xl sm:text-4xl font-bold tracking-wide leading-snug">
-            MSC 地中海榮耀號<br class="sm:hidden" />
-            <span class="inline-block bg-coral px-3 py-0.5 rounded-2xl border-[3px] border-ink shadow-[3px_3px_0px_#3E3A39] mt-1">沖繩跳島跨年繪本之旅</span>
-          </h1>
-          <p class="text-sm sm:text-base font-bold pt-1">
-            基隆港啟航 ➔ 宮古島 ➔ 沖繩那霸 ➔ 石垣島 ➔ 元旦返航
-          </p>
-        </div>
-
-        <!-- 手繪風 SVG 首頁主插圖：MSC 榮耀號、沖繩風獅爺、海浪與海鷗 -->
-        <div class="ehon-box-sm bg-aqua p-3 sm:p-4 mb-6 overflow-hidden">
-          <svg viewBox="0 0 680 310" class="w-full h-auto block" role="img" aria-label="MSC榮耀號郵輪航行在沖繩碧海藍天與風獅爺揮手的繪本插圖">
-            <!-- 溫暖山吹黃太陽 -->
-            <g class="anim-sun" style="transform-origin: 580px 65px;">
-              <circle cx="580" cy="65" r="34" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
-              <line x1="580" y1="16" x2="580" y2="6" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="580" y1="114" x2="580" y2="124" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="531" y1="65" x2="521" y2="65" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="629" y1="65" x2="639" y2="65" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="545" y1="30" x2="537" y2="22" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="615" y1="100" x2="623" y2="108" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="615" y1="30" x2="623" y2="22" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <line x1="545" y1="100" x2="537" y2="108" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-              <!-- 太陽笑臉 -->
-              <circle cx="570" cy="62" r="2.8" fill="#3E3A39"/>
-              <circle cx="590" cy="62" r="2.8" fill="#3E3A39"/>
-              <path d="M573 72 Q580 78 587 72" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-linecap="round"/>
-            </g>
-
-            <!-- 雲朵 1 (左) -->
-            <g class="anim-bob">
-              <path d="M65 80 H155 A18 18 0 0 0 155 46 A24 24 0 0 0 112 34 A22 22 0 0 0 70 48 A16 16 0 0 0 65 80 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-            </g>
-
-            <!-- 雲朵 2 (中右) -->
-            <g class="anim-wave">
-              <path d="M375 65 H450 A15 15 0 0 0 450 38 A20 20 0 0 0 412 28 A18 18 0 0 0 380 40 A14 14 0 0 0 375 65 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-            </g>
-
-            <!-- 海鷗 -->
-            <path d="M235 52 Q245 40 255 52 Q265 40 275 52" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M295 72 Q302 63 310 72 Q318 63 325 72" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-
-            <!-- 遠方沖繩翠綠小島與燈塔 -->
-            <g>
-              <path d="M490 230 Q545 165 615 230 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-              <path d="M565 230 Q605 185 655 230 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-              <!-- 白色小燈塔 -->
-              <rect x="540" y="160" width="14" height="32" rx="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-              <path d="M537 160 H557 L547 147 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-            </g>
-
-            <!-- 慶祝跨年煙火/星星點綴 -->
-            <g class="anim-bob">
-              <path d="M195 95 L200 107 L212 112 L200 117 L195 129 L190 117 L178 112 L190 107 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
-              <circle cx="485" cy="115" r="6" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="85" cy="128" r="5" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
-            </g>
-
-            <!-- 主角：MSC Bellissima 榮耀號大型郵輪 -->
-            <g class="anim-ship">
-              <!-- 煙囪 (MSC 標誌性煙囪) -->
-              <path d="M165 110 L180 72 H225 L232 110 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-              <rect x="174" y="80" width="52" height="12" fill="#3E3A39"/>
-              <!-- 煙囪冒出的可愛雲朵泡泡 -->
-              <circle cx="155" cy="62" r="9" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-              <circle cx="136" cy="54" r="6" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-
-              <!-- 亞利桑那水上樂園珊瑚粉滑水道 -->
-              <path d="M125 135 Q105 102 140 96 Q162 94 150 135" fill="none" stroke="#F2A497" stroke-width="9" stroke-linecap="round"/>
-              <path d="M125 135 Q105 102 140 96 Q162 94 150 135" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-
-              <!-- 頂層甲板艙房 (Deck 15-18) -->
-              <rect x="140" y="110" width="215" height="28" rx="10" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-              <!-- 中層陽台艙房 (Deck 10-14) -->
-              <rect x="115" y="135" width="275" height="32" rx="10" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-              <!-- 船艙窗戶與珊瑚粉/山吹黃裝飾帶 -->
-              <rect x="130" y="146" width="240" height="10" rx="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="165" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="190" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="215" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="240" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="265" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="290" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="315" cy="124" r="5" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-
-              <!-- 船頭可愛沖繩風獅爺 (Shisa) 揮手迎接 -->
-              <g transform="translate(365, 92)">
-                <polygon points="4,18 10,4 18,16" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
-                <polygon points="30,16 38,4 44,18" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5" stroke-linejoin="round"/>
-                <rect x="6" y="14" width="36" height="30" rx="12" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-                <circle cx="6" cy="24" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-                <circle cx="42" cy="24" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-                <circle cx="17" cy="25" r="4" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-                <circle cx="18" cy="25" r="1.8" fill="#3E3A39"/>
-                <circle cx="31" cy="25" r="4" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-                <circle cx="30" cy="25" r="1.8" fill="#3E3A39"/>
-                <rect x="15" y="33" width="18" height="7" rx="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.2"/>
-              </g>
-
-              <!-- 船身主體 (Hull) -->
-              <path d="M90 165 H445 L410 232 H112 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-              <!-- 船底珊瑚粉吃水線 -->
-              <path d="M104 205 H424 L410 232 H112 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-
-              <!-- 船身舷窗與 MSC 榮耀號字樣牌 -->
-              <rect x="150" y="175" width="145" height="22" rx="8" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
-              <text x="222" y="191" text-anchor="middle" fill="#3E3A39" font-size="13" font-weight="bold" font-family="Huninn, sans-serif">MSC BELLISSIMA</text>
-              <circle cx="325" cy="186" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="350" cy="186" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-              <circle cx="375" cy="186" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-            </g>
-
-            <!-- 前景繪本波浪層 1 -->
-            <g class="anim-wave">
-              <path d="M-20 230 Q25 212 70 230 T160 230 T250 230 T340 230 T430 230 T520 230 T610 230 T700 230 V315 H-20 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-              <path d="M-20 244 Q25 226 70 244 T160 244 T250 244 T340 244 T430 244 T520 244 T610 244 T700 244 V315 H-20 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-            </g>
-
-            <!-- 海面跳躍的小海豚與扶桑花 -->
-            <g transform="translate(465, 248)">
-              <circle cx="20" cy="20" r="14" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-              <circle cx="20" cy="20" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-            </g>
-            <path d="M90 278 Q125 266 160 278" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-            <path d="M280 285 Q320 272 360 285" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-            <path d="M525 280 Q560 268 595 280" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-          </svg>
-        </div>
-
-        <!-- 出發倒數計時器 (2026/12/28 18:00 啟航) -->
-        <div class="ehon-box-sm bg-paper p-4 sm:p-5 text-center">
-          <div class="flex items-center justify-center gap-2 mb-3">
-            <span class="inline-block w-3 h-3 rounded-full bg-coral border-2 border-ink"></span>
-            <h2 id="countdownTitle" class="text-base sm:text-lg font-bold">距離 2026/12/28 基隆港鳴笛啟航還有</h2>
-            <span class="inline-block w-3 h-3 rounded-full bg-wakatake border-2 border-ink"></span>
-          </div>
-
-          <div class="grid grid-cols-4 gap-2.5 sm:gap-4 max-w-md mx-auto">
-            <div class="ehon-box-sm bg-yamabuki py-2.5 px-2">
-              <div id="cd-days" class="text-2xl sm:text-3xl font-bold leading-none">00</div>
-              <div class="text-xs sm:text-sm font-bold mt-1">天 (Days)</div>
-            </div>
-            <div class="ehon-box-sm bg-coral py-2.5 px-2">
-              <div id="cd-hours" class="text-2xl sm:text-3xl font-bold leading-none">00</div>
-              <div class="text-xs sm:text-sm font-bold mt-1">時 (Hrs)</div>
-            </div>
-            <div class="ehon-box-sm bg-aqua py-2.5 px-2">
-              <div id="cd-mins" class="text-2xl sm:text-3xl font-bold leading-none">00</div>
-              <div class="text-xs sm:text-sm font-bold mt-1">分 (Mins)</div>
-            </div>
-            <div class="ehon-box-sm bg-wakatake py-2.5 px-2">
-              <div id="cd-secs" class="text-2xl sm:text-3xl font-bold leading-none">00</div>
-              <div class="text-xs sm:text-sm font-bold mt-1">秒 (Secs)</div>
-            </div>
-          </div>
-
-          <p id="countdownSub" class="text-xs sm:text-sm mt-3 font-bold">
-            📍 登船地點：基隆港西岸旅客碼頭（報到開放時間 13:30・預訂號碼 #73476850・房號 #13069）
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         3. 船班／交通資訊卡片 (Boarding Pass Style Card)
-         ========================================== -->
-    <section id="cruise-card" class="scroll-mt-20">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
-        <h2 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
-          <span class="w-8 h-8 rounded-xl bg-aqua border-[3px] border-ink inline-flex items-center justify-center shadow-[2px_2px_0px_#3E3A39]">🎫</span>
-          郵輪船班 ＆ 靠岸時刻表
-        </h2>
-        <span class="ehon-pill bg-yamabuki px-3 py-0.5 text-xs font-bold">預訂號碼：73476850</span>
-      </div>
-
-      <!-- 登船證造型卡片 -->
-      <div class="ehon-box overflow-hidden">
-        <!-- 票頭 -->
-        <div class="bg-aqua border-b-[3px] border-ink px-5 py-3.5 flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="ehon-pill bg-washi px-2.5 py-0.5 text-xs font-bold">CRUISE PASS</span>
-            <span class="font-bold text-base sm:text-lg">MSC Bellissima 地中海榮耀號</span>
-            <span class="ehon-pill bg-washi px-2.5 py-0.5 text-xs font-bold">房號：13069</span>
-          </div>
-          <span class="text-xs sm:text-sm font-bold bg-yamabuki px-3 py-0.5 rounded-full border-[2px] border-ink">
-            報到開放 13:30
-          </span>
-        </div>
-
-        <!-- 啟航與返抵大資訊 -->
-        <div class="p-5 sm:p-6">
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 items-center text-center">
-            <!-- 出發 -->
-            <div class="ehon-box-sm bg-paper p-3.5">
-              <span class="ehon-pill bg-coral px-2.5 py-0.5 text-xs font-bold">DEPARTURE 啟航</span>
-              <div class="text-2xl font-bold mt-2">基隆港 KEELUNG</div>
-              <div class="text-sm font-bold mt-1">2026/12/28 (一) 18:00</div>
-              <div class="text-xs mt-1 bg-yamabuki py-1 px-2 rounded-lg border-2 border-ink font-bold">報到開放時間 13:30</div>
-            </div>
-
-            <!-- 航線圖示 -->
-            <div class="flex flex-col items-center justify-center py-1">
-              <div class="text-xs font-bold bg-wakatake px-3 py-1 ehon-pill mb-2">沖繩三島跳島巡遊</div>
-              <div class="w-full flex items-center justify-center gap-1">
-                <span class="w-3 h-3 rounded-full bg-coral border-2 border-ink"></span>
-                <div class="flex-1 border-t-[3px] border-dashed border-ink"></div>
-                <span class="text-2xl anim-bob">🚢</span>
-                <div class="flex-1 border-t-[3px] border-dashed border-ink"></div>
-                <span class="w-3 h-3 rounded-full bg-wakatake border-2 border-ink"></span>
-              </div>
-              <div class="text-xs font-bold mt-2">宮古島 ➔ 那霸 ➔ 石垣島</div>
-            </div>
-
-            <!-- 返抵 -->
-            <div class="ehon-box-sm bg-paper p-3.5">
-              <span class="ehon-pill bg-wakatake px-2.5 py-0.5 text-xs font-bold">ARRIVAL 返抵</span>
-              <div class="text-2xl font-bold mt-2">基隆港 KEELUNG</div>
-              <div class="text-sm font-bold mt-1">2027/01/01 (五) 07:00</div>
-              <div class="text-xs mt-1 bg-washi py-1 px-2 rounded-lg border-2 border-ink">08:30 起依序辦理離船</div>
-            </div>
-          </div>
-
-          <!-- 虛線分隔 -->
-          <div class="ticket-divider my-5"></div>
-
-          <!-- 5天停靠港明細小表格 -->
-          <div class="space-y-2.5">
-            <h3 class="text-sm sm:text-base font-bold flex items-center gap-1.5 mb-2">
-              <span>⚓</span> 每日停靠港口與預計抵離時間（以船上最終公告為準）
-            </h3>
-            <div class="grid grid-cols-1 sm:grid-cols-5 gap-2.5">
-              <div class="ehon-box-sm bg-yamabuki p-3 text-center">
-                <div class="text-xs font-bold">Day 1・12/28(一)</div>
-                <div class="text-base font-bold my-1">🇹🇼 基隆港</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">13:30報到 / 18:00啟航</div>
-              </div>
-              <div class="ehon-box-sm bg-aqua p-3 text-center">
-                <div class="text-xs font-bold">Day 2・12/29(二)</div>
-                <div class="text-base font-bold my-1">🏖️ 宮古島</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">08:00 - 18:00</div>
-              </div>
-              <div class="ehon-box-sm bg-coral p-3 text-center">
-                <div class="text-xs font-bold">Day 3・12/30(三)</div>
-                <div class="text-base font-bold my-1">🌺 沖繩那霸</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">07:00 - 19:00</div>
-              </div>
-              <div class="ehon-box-sm bg-wakatake p-3 text-center">
-                <div class="text-xs font-bold">Day 4・12/31(四)</div>
-                <div class="text-base font-bold my-1">🐮 石垣島</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">09:00 - 19:00</div>
-              </div>
-              <div class="ehon-box-sm bg-paper p-3 text-center">
-                <div class="text-xs font-bold">Day 5・01/01(五)</div>
-                <div class="text-base font-bold my-1">🌅 基隆港</div>
-                <div class="text-xs bg-washi rounded-lg py-1 px-1.5 border-2 border-ink font-bold">07:00 抵港</div>
-              </div>
-            </div>
-          </div>
-
-          <!-- 個人接駁與登船備忘錄（可自行編輯並自動儲存） -->
-          <div class="mt-5 ehon-box-sm bg-paper p-3.5">
-            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
-              <span class="text-xs sm:text-sm font-bold flex items-center gap-1.5">
-                <span>📝</span> 我們的登船梯次／接駁車／包車聯絡備忘（點擊可直接修改儲存）：
-              </span>
-              <span id="transportSaveBadge" class="text-xs bg-wakatake px-2.5 py-0.5 ehon-pill font-bold hidden">✓ 已儲存</span>
-            </div>
-            <textarea
-              id="customTransportNote"
-              rows="2"
-              oninput="saveTransportNote()"
-              class="w-full bg-washi border-[2.5px] border-ink rounded-xl p-2.5 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/30"
-              placeholder="例如：12/28 11:30 台北車站搭台鐵至基隆站｜宮古島包車司機：田中先生｜石垣島金城燒肉已預約 12:30"
-            >預訂號碼：73476850｜房號：13069｜12/28 報到開放時間 13:30（基隆港西岸碼頭）｜登船請備妥護照正本、護照影本2份、紙本船票與行李條！</textarea>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         4. 每日行程 (Daily Itinerary: Tabs + SVG + Timeline)
-         ========================================== -->
-    <section id="itinerary" class="scroll-mt-20">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
-        <h2 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
-          <span class="w-8 h-8 rounded-xl bg-coral border-[3px] border-ink inline-flex items-center justify-center shadow-[2px_2px_0px_#3E3A39]">🗓️</span>
-          每日跳島行程表
-        </h2>
-        <div class="flex items-center gap-1.5 text-xs font-bold">
-          <span class="ehon-pill bg-coral px-2.5 py-0.5">★ 必去重點</span>
-          <span class="ehon-pill bg-aqua px-2.5 py-0.5">彩色交通標籤</span>
-        </div>
-      </div>
-
-      <!-- 上方日期切換按鈕列 (5 Days Tabs) -->
-      <div role="tablist" aria-label="選擇行程日期" class="grid grid-cols-5 gap-2 mb-4">
-        <button type="button" onclick="selectDay(0)" id="day-tab-0" role="tab" aria-selected="true" class="ehon-btn py-2.5 px-1 text-center bg-coral">
-          <div class="text-[11px] sm:text-xs font-bold">Day 1</div>
-          <div class="text-sm sm:text-base font-bold">12/28</div>
-          <div class="text-[11px] sm:text-xs font-bold truncate">基隆啟航</div>
-        </button>
-        <button type="button" onclick="selectDay(1)" id="day-tab-1" role="tab" aria-selected="false" class="ehon-btn py-2.5 px-1 text-center bg-washi">
-          <div class="text-[11px] sm:text-xs font-bold">Day 2</div>
-          <div class="text-sm sm:text-base font-bold">12/29</div>
-          <div class="text-[11px] sm:text-xs font-bold truncate">宮古島</div>
-        </button>
-        <button type="button" onclick="selectDay(2)" id="day-tab-2" role="tab" aria-selected="false" class="ehon-btn py-2.5 px-1 text-center bg-washi">
-          <div class="text-[11px] sm:text-xs font-bold">Day 3</div>
-          <div class="text-sm sm:text-base font-bold">12/30</div>
-          <div class="text-[11px] sm:text-xs font-bold truncate">沖繩那霸</div>
-        </button>
-        <button type="button" onclick="selectDay(3)" id="day-tab-3" role="tab" aria-selected="false" class="ehon-btn py-2.5 px-1 text-center bg-washi">
-          <div class="text-[11px] sm:text-xs font-bold">Day 4</div>
-          <div class="text-sm sm:text-base font-bold">12/31</div>
-          <div class="text-[11px] sm:text-xs font-bold truncate">石垣跨年</div>
-        </button>
-        <button type="button" onclick="selectDay(4)" id="day-tab-4" role="tab" aria-selected="false" class="ehon-btn py-2.5 px-1 text-center bg-washi">
-          <div class="text-[11px] sm:text-xs font-bold">Day 5</div>
-          <div class="text-sm sm:text-base font-bold">01/01</div>
-          <div class="text-[11px] sm:text-xs font-bold truncate">元旦返航</div>
-        </button>
-      </div>
-
-      <!-- 每日行程主卡片（切換日期時觸發彈跳效果） -->
-      <div id="itineraryCardContainer" class="ehon-box p-4 sm:p-6 anim-bounce-in">
-        <!-- 目的地繪本插圖與當日主題標頭 -->
-        <div id="dayHeaderBanner" class="ehon-box-sm p-4 mb-6 bg-yamabuki">
-          <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center">
-            <div class="md:col-span-7 space-y-2">
-              <div class="flex flex-wrap items-center gap-2">
-                <span id="dayBadge" class="ehon-pill bg-washi px-3 py-0.5 text-xs sm:text-sm font-bold">Day 1 ・ 2026/12/28 (週一)</span>
-                <span id="dayWeatherTag" class="ehon-pill bg-aqua px-2.5 py-0.5 text-xs font-bold">⚓ 13:30報到・18:00啟航</span>
-              </div>
-              <h3 id="dayTitle" class="text-xl sm:text-2xl font-bold leading-snug">
-                基隆港登船・探索榮耀大道與啟航派對
-              </h3>
-              <p id="daySummary" class="text-xs sm:text-sm font-bold leading-relaxed">
-                13:30 報到開放後帶著愉快心情登上 17.2 萬噸海上宮殿！漫步 96 公尺 LED 天幕「榮耀大道」，在甲板吹海風欣賞港都夕陽。
-              </p>
-            </div>
-            <!-- 當日專屬手繪 SVG 插圖容器 -->
-            <div id="daySvgContainer" class="md:col-span-5 ehon-box-sm bg-washi p-2 flex items-center justify-center">
-              <!-- 由 JS 注入當日專屬手繪 SVG -->
-            </div>
-          </div>
-        </div>
-
-        <!-- 下方垂直時間軸 (Timeline) -->
-        <div class="relative pl-6 sm:pl-8 border-l-[3px] border-ink ml-3 sm:ml-4 space-y-5" id="timelineList">
-          <!-- 由 JS 動態渲染時間軸項目 -->
-        </div>
-
-        <!-- 底部前後日快速切換鈕 -->
-        <div class="mt-6 pt-4 border-t-[3px] border-dashed border-ink flex items-center justify-between gap-3">
-          <button type="button" id="prevDayBtn" onclick="changeDayRelative(-1)" class="ehon-btn bg-paper hover:bg-yamabuki px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1">
-            <span>⬅️</span> 前一天行程
-          </button>
-          <span id="dayPageIndicator" class="text-xs sm:text-sm font-bold">第 1 / 5 天</span>
-          <button type="button" id="nextDayBtn" onclick="changeDayRelative(1)" class="ehon-btn bg-yamabuki hover:bg-coral px-4 py-2 text-xs sm:text-sm font-bold flex items-center gap-1">
-            後一天行程 <span>➡️</span>
-          </button>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         5. 可打勾的待辦清單 (Interactive Checklist)
-         ========================================== -->
-    <section id="checklist" class="scroll-mt-20">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
-        <h2 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
-          <span class="w-8 h-8 rounded-xl bg-wakatake border-[3px] border-ink inline-flex items-center justify-center shadow-[2px_2px_0px_#3E3A39]">☑️</span>
-          行前準備 ＆ 郵輪必備清單
-        </h2>
-        <button type="button" onclick="resetChecklist()" class="ehon-pill bg-paper hover:bg-coral px-3 py-1 text-xs font-bold">
-          🔄 重設預設清單
-        </button>
-      </div>
-
-      <div class="ehon-box p-4 sm:p-6 space-y-5">
-        <!-- 進度條區塊 -->
-        <div class="ehon-box-sm bg-paper p-3.5">
-          <div class="flex items-center justify-between text-xs sm:text-sm font-bold mb-2">
-            <span>🎒 行李打包完成度</span>
-            <span id="checklistProgressText" class="ehon-pill bg-yamabuki px-2.5 py-0.5">已完成 0 / 0 項 (0%)</span>
-          </div>
-          <div class="w-full h-5 bg-washi border-[3px] border-ink rounded-full overflow-hidden">
-            <div id="checklistProgressBar" class="h-full bg-wakatake border-r-[3px] border-ink transition-all duration-300" style="width: 0%;"></div>
-          </div>
-        </div>
-
-        <!-- 分類篩選按鈕 -->
-        <div class="flex flex-wrap items-center gap-2">
-          <button type="button" onclick="filterChecklist('all')" id="filter-all" class="ehon-pill bg-yamabuki px-3 py-1 text-xs sm:text-sm font-bold">全部項目</button>
-          <button type="button" onclick="filterChecklist('證件財務')" id="filter-證件財務" class="ehon-pill bg-washi px-3 py-1 text-xs sm:text-sm font-bold">🪪 證件與財務</button>
-          <button type="button" onclick="filterChecklist('郵輪生活')" id="filter-郵輪生活" class="ehon-pill bg-washi px-3 py-1 text-xs sm:text-sm font-bold">🚢 郵輪必備物品</button>
-          <button type="button" onclick="filterChecklist('岸上觀光')" id="filter-岸上觀光" class="ehon-pill bg-washi px-3 py-1 text-xs sm:text-sm font-bold">🏖️ 岸上觀光準備</button>
-        </div>
-
-        <!-- 待辦項目列表 -->
-        <div id="checklistContainer" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <!-- 由 JS 渲染 -->
-        </div>
-
-        <!-- 新增自訂待辦事項 -->
-        <form onsubmit="addChecklistItem(event)" class="ehon-box-sm bg-paper p-3.5 flex flex-col sm:flex-row gap-2.5">
-          <select id="newTodoCategory" aria-label="選擇待辦分類" class="bg-washi border-[3px] border-ink rounded-xl px-3 py-2 text-xs sm:text-sm font-bold focus:outline-none">
-            <option value="證件財務">🪪 證件與財務</option>
-            <option value="郵輪生活">🚢 郵輪必備物品</option>
-            <option value="岸上觀光">🏖️ 岸上觀光準備</option>
-          </select>
-          <input
-            type="text"
-            id="newTodoInput"
-            placeholder="新增您的專屬待辦或伴手禮清單（例：買邊銀食堂石垣島辣油）..."
-            class="flex-1 bg-washi border-[3px] border-ink rounded-xl px-3.5 py-2 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/20"
-          />
-          <button type="submit" class="ehon-btn bg-wakatake hover:bg-yamabuki px-4 py-2 text-xs sm:text-sm font-bold shrink-0">
-            ＋ 新增項目
-          </button>
-        </form>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         6. 住宿資訊 (Accommodation Info: MSC Bellissima)
-         ========================================== -->
-    <section id="accommodation" class="scroll-mt-20">
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-3 px-1">
-        <h2 class="text-xl sm:text-2xl font-bold flex items-center gap-2">
-          <span class="w-8 h-8 rounded-xl bg-yamabuki border-[3px] border-ink inline-flex items-center justify-center shadow-[2px_2px_0px_#3E3A39]">🛏️</span>
-          海上住宿 ＆ 郵輪設施指南
-        </h2>
-        <span class="ehon-pill bg-coral px-3 py-0.5 text-xs font-bold">房號：13069</span>
-      </div>
-
-      <div class="ehon-box p-4 sm:p-6 space-y-6">
-        <!-- 郵輪基本介紹與手繪船艙插圖 -->
-        <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-center ehon-box-sm bg-paper p-4">
-          <div class="md:col-span-8 space-y-2">
-            <div class="flex flex-wrap items-center gap-2">
-              <span class="ehon-pill bg-yamabuki px-3 py-0.5 text-xs font-bold">MSC Cruises</span>
-              <span class="ehon-pill bg-aqua px-3 py-0.5 text-xs font-bold">房號 13069</span>
-              <span class="ehon-pill bg-washi px-3 py-0.5 text-xs font-bold">預訂 #73476850</span>
-            </div>
-            <h3 class="text-lg sm:text-2xl font-bold">MSC 地中海榮耀號 (MSC Bellissima)</h3>
-            <p class="text-xs sm:text-sm font-bold leading-relaxed">
-              入住期間：2026/12/28 (一) – 2027/01/01 (五) 共 4 晚（房號 13069）。<br/>
-              艙房內配備雙人床（可拆為兩張單人床）、專屬衛浴、電視、保險箱、吹風機及 110V 美規與 220V 歐規插座，並有 24 小時客艙服務員細心照料。
-            </p>
-          </div>
-          <!-- 陽台艙房海景手繪 SVG -->
-          <div class="md:col-span-4 ehon-box-sm bg-washi p-2.5 flex items-center justify-center">
-            <svg viewBox="0 0 220 145" class="w-full h-auto" role="img" aria-label="郵輪海景陽台艙房繪本插圖">
-              <rect x="20" y="15" width="95" height="95" rx="10" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-              <circle cx="88" cy="40" r="12" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-              <path d="M22 82 Q45 74 68 82 T113 82 V108 H22 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-              <line x1="67" y1="15" x2="67" y2="110" stroke="#3E3A39" stroke-width="3"/>
-              <path d="M18 15 H38 Q34 62 20 95 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-              <rect x="95" y="75" width="105" height="45" rx="8" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-              <rect x="95" y="88" width="105" height="32" rx="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
-              <rect x="155" y="62" width="36" height="16" rx="6" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
-              <rect x="115" y="65" width="34" height="14" rx="6" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-              <line x1="10" y1="125" x2="210" y2="125" stroke="#3E3A39" stroke-width="3" stroke-linecap="round"/>
-            </svg>
-          </div>
-        </div>
-
-        <!-- 我們的艙房與用餐梯次小卡（可自行記錄並儲存至 localStorage） -->
-        <div class="ehon-box-sm bg-washi p-4">
-          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <h4 class="text-sm sm:text-base font-bold flex items-center gap-1.5">
-              <span>🔑</span> 我們的艙房資訊卡（可直接修改，自動記憶於手機中）
-            </h4>
-            <span id="cabinSaveBadge" class="text-xs bg-wakatake px-2.5 py-0.5 ehon-pill font-bold hidden">✓ 已儲存</span>
-          </div>
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-            <div>
-              <label for="cabinType" class="block text-xs font-bold mb-1">預訂號碼</label>
-              <input id="cabinType" type="text" oninput="saveCabinInfo()" value="73476850" class="w-full bg-paper border-[2.5px] border-ink rounded-xl px-2.5 py-1.5 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/30"/>
-            </div>
-            <div>
-              <label for="cabinNumber" class="block text-xs font-bold mb-1">房號</label>
-              <input id="cabinNumber" type="text" oninput="saveCabinInfo()" value="13069" class="w-full bg-paper border-[2.5px] border-ink rounded-xl px-2.5 py-1.5 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/30"/>
-            </div>
-            <div>
-              <label for="dinnerTime" class="block text-xs font-bold mb-1">報到開放時間</label>
-              <input id="dinnerTime" type="text" oninput="saveCabinInfo()" value="13:30" class="w-full bg-paper border-[2.5px] border-ink rounded-xl px-2.5 py-1.5 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/30"/>
-            </div>
-            <div>
-              <label for="musterStation" class="block text-xs font-bold mb-1">救生演習集合站</label>
-              <input id="musterStation" type="text" oninput="saveCabinInfo()" value="依船卡標示 (A~F區)" class="w-full bg-paper border-[2.5px] border-ink rounded-xl px-2.5 py-1.5 text-xs sm:text-sm font-bold focus:outline-none focus:bg-yamabuki/30"/>
-            </div>
-          </div>
-        </div>
-
-        <!-- 榮耀號 4 大必玩亮點（繪本四色卡片） -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-          <div class="ehon-box-sm bg-coral p-4">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-base sm:text-lg font-bold">✨ 96公尺榮耀大道 ＆ 水晶旋梯</span>
-              <span class="ehon-pill bg-washi px-2 py-0.5 text-xs font-bold">Deck 6-7</span>
-            </div>
-            <p class="text-xs sm:text-sm font-bold leading-relaxed">
-              80 公尺亞洲最大海上 LED 天幕每日定時上演奇幻天幕秀！中庭鑲嵌 61,440 顆施華洛世奇水晶旋梯，是穿上晚禮服必拍的打卡聖地。
-            </p>
-          </div>
-
-          <div class="ehon-box-sm bg-yamabuki p-4">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-base sm:text-lg font-bold">🍽️ 免費主餐廳 ＆ 20小時自助百匯</span>
-              <span class="ehon-pill bg-washi px-2 py-0.5 text-xs font-bold">Deck 5/6/15</span>
-            </div>
-            <p class="text-xs sm:text-sm font-bold leading-relaxed">
-              包含櫻桃餐廳、燈塔餐廳、海王餐廳（每日更換歐式精緻菜單），以及 15 樓市集自助餐廳（Marketplace Buffet）從早到宵夜免費享用！
-            </p>
-          </div>
-
-          <div class="ehon-box-sm bg-aqua p-4">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-base sm:text-lg font-bold">💦 亞利桑那水上樂園 ＆ 室內外泳池</span>
-              <span class="ehon-pill bg-washi px-2 py-0.5 text-xs font-bold">Deck 15-19</span>
-            </div>
-            <p class="text-xs sm:text-sm font-bold leading-relaxed">
-              擁有 3 條刺激海上滑水道、跨越甲板的喜馬拉雅高空繩索橋，以及冬季也能溫暖戲水的大峽谷室內恆溫泳池與按摩熱水池。
-            </p>
-          </div>
-
-          <div class="ehon-box-sm bg-wakatake p-4">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-base sm:text-lg font-bold">🎭 倫敦大劇院 ＆ 跨年倒數派對</span>
-              <span class="ehon-pill bg-washi px-2 py-0.5 text-xs font-bold">Deck 6/15</span>
-            </div>
-            <p class="text-xs sm:text-sm font-bold leading-relaxed">
-              登船後連上船內免費 Wi-Fi 即可使用《MSC for Me》App 免費預約每晚倫敦大劇院大秀；12/31 晚間更有全船跨年倒數狂歡派對！
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==========================================
-         7. 頁尾與一鍵下載 / GitHub Pages 發布按鈕
-         ========================================== -->
-    <footer class="pt-4">
-      <div class="ehon-box bg-paper p-5 text-center space-y-4">
-        <div class="inline-flex items-center gap-2 ehon-pill bg-yamabuki px-4 py-1 text-xs sm:text-sm font-bold">
-          <span>🚢</span> 祝您擁有美好的 2026–2027 沖繩跨年郵輪回憶！
-        </div>
-        <p class="text-xs sm:text-sm font-bold max-w-xl mx-auto">
-          本旅遊手冊支援離線瀏覽與自動記憶您的待辦清單、艙房與交通備註。您可以直接下載此單一 HTML 檔案並免費發佈到您的 GitHub Pages！
-        </p>
-        <div class="flex flex-wrap items-center justify-center gap-3">
-          <button type="button" onclick="downloadSingleHtml()" class="ehon-btn bg-coral hover:bg-yamabuki px-5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2">
-            <span>💾</span> 下載單一 HTML 檔 (index.html)
-          </button>
-          <button type="button" onclick="openGithubModal()" class="ehon-btn bg-wakatake hover:bg-aqua px-5 py-2.5 text-xs sm:text-sm font-bold inline-flex items-center gap-2">
-            <span>🐙</span> 查看 GitHub 網頁發佈步驟
-          </button>
-        </div>
-      </div>
-    </footer>
-
-  </main>
-
-  <!-- ==========================================
-       GitHub Pages 發佈教學小幫手 Modal
-       ========================================== -->
-  <div id="githubModal" class="fixed inset-0 z-50 bg-ink/60 hidden items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="githubModalTitle">
-    <div class="ehon-box bg-washi max-w-xl w-full max-h-[90vh] overflow-y-auto p-5 sm:p-6 space-y-4">
-      <div class="flex items-center justify-between border-b-[3px] border-ink pb-3">
-        <h3 id="githubModalTitle" class="text-lg sm:text-xl font-bold flex items-center gap-2">
-          <span>🐙</span> 免費發佈到您的 GitHub Pages 網頁指南
-        </h3>
-        <button type="button" onclick="closeGithubModal()" class="ehon-btn bg-coral px-3 py-1 text-xs font-bold">✕ 關閉</button>
-      </div>
-
-      <div class="space-y-3 text-xs sm:text-sm font-bold leading-relaxed">
-        <div class="ehon-box-sm bg-yamabuki p-3.5">
-          <div class="text-sm sm:text-base mb-1">方法 A：完全免寫指令！直接用 GitHub 網頁上傳（最推薦 ⭐️）</div>
-          <ol class="list-decimal list-inside space-y-1.5">
-            <li>點擊下方按鈕<strong>「💾 下載 index.html 檔案」</strong>存到電腦或手機。</li>
-            <li>登入 <a href="https://github.com/new" target="_blank" rel="noopener noreferrer" class="underline decoration-2">GitHub 建立新專案 (New repository)</a>，名稱可取為 <code>msc-cruise-2026</code>，勾選 <strong>Public</strong> 並按 <strong>Create repository</strong>。</li>
-            <li>進入專案頁面後，點擊 <strong>uploading an existing file</strong>，把剛剛下載的 <code>index.html</code> 拖曳上傳，並按底部綠色按鈕 <strong>Commit changes</strong>。</li>
-            <li>點擊上方選單 <strong>Settings</strong> ➔ 左側選單 <strong>Pages</strong>。</li>
-            <li>在 <strong>Build and deployment (Branch)</strong> 將 <code>None</code> 改為 <code>main</code> 並按 <strong>Save</strong>。</li>
-            <li>等待約 1 分鐘重新整理，就會出現您的專屬旅遊網址：<code>https://您的帳號.github.io/msc-cruise-2026/</code> 囉！🎉</li>
-          </ol>
-        </div>
-
-        <div class="ehon-box-sm bg-paper p-3.5 space-y-2">
-          <div class="flex items-center justify-between">
-            <span>方法 B：使用 Git 終端機指令快速推播</span>
-            <button type="button" onclick="copyGitCommands()" class="ehon-pill bg-aqua hover:bg-wakatake px-3 py-0.5 text-xs font-bold" id="copyGitBtn">📋 複製指令</button>
-          </div>
-          <pre id="gitCommandsText" class="bg-washi border-[2.5px] border-ink rounded-xl p-3 text-xs overflow-x-auto font-mono">mkdir msc-cruise-2026 && cd msc-cruise-2026
-# 將下載的 index.html 放入此資料夾後執行：
-git init
-git branch -M main
-git add index.html
-git commit -m "Add MSC Bellissima 2026-2027 New Year Cruise website"
-git remote add origin https://github.com/您的GitHub帳號/msc-cruise-2026.git
-git push -u origin main</pre>
-        </div>
-      </div>
-
-      <div class="flex flex-wrap items-center justify-end gap-2 pt-2">
-        <button type="button" onclick="downloadSingleHtml()" class="ehon-btn bg-wakatake hover:bg-yamabuki px-4 py-2 text-xs sm:text-sm font-bold">
-          💾 下載 index.html 檔案
-        </button>
-        <button type="button" onclick="closeGithubModal()" class="ehon-btn bg-paper px-4 py-2 text-xs sm:text-sm font-bold">
-          我知道了
-        </button>
+<!-- ================= 首頁 ================= -->
+<section class="panel on" id="panel-home" aria-label="首頁">
+  <div class="hero" id="hero" data-weather="sun">
+    <svg class="scene" viewBox="0 0 800 430" role="img" aria-label="幾何繪本風插畫：MSC 郵輪航行在沖繩小島之間">
+      <g class="sungrp">
+        <g class="sun-rays" stroke="#e8a94e" stroke-width="7" stroke-linecap="round">
+          <line x1="688" y1="22" x2="688" y2="42"/><line x1="688" y1="142" x2="688" y2="162"/>
+          <line x1="618" y1="92" x2="638" y2="92"/><line x1="738" y1="92" x2="758" y2="92"/>
+          <line x1="639" y1="43" x2="653" y2="57"/><line x1="723" y1="127" x2="737" y2="141"/>
+          <line x1="737" y1="43" x2="723" y2="57"/><line x1="653" y1="127" x2="639" y2="141"/>
+        </g>
+        <circle cx="688" cy="92" r="40" fill="#f7d08a" stroke="#3d3a34" stroke-width="3.5"/>
+        <circle cx="674" cy="86" r="4" fill="#3d3a34"/><circle cx="702" cy="86" r="4" fill="#3d3a34"/>
+        <path d="M674 102 Q688 113 702 102" fill="none" stroke="#3d3a34" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <g class="cloud-a" fill="#fffdf7" stroke="#3d3a34" stroke-width="3.5">
+        <path d="M70 96 a30 24 0 0 1 28-24 a34 27 0 0 1 62-6 a26 21 0 0 1 24 30 z"/>
+      </g>
+      <g class="cloud-b" fill="#fffdf7" stroke="#3d3a34" stroke-width="3.5" opacity=".92">
+        <path d="M430 66 a24 19 0 0 1 22-19 a28 22 0 0 1 50-5 a21 17 0 0 1 19 24 z"/>
+      </g>
+      <g class="plane" stroke="#3d3a34" stroke-width="3" fill="#fffdf7">
+        <path d="M0 120 L52 108 L78 118 L54 126 L60 140 L46 138 L34 128 L8 132 Z" stroke-linejoin="round"/>
+        <path d="M-34 128 h22 M-46 140 h26" stroke="#7a7264" stroke-linecap="round" fill="none"/>
+      </g>
+      <!-- islands -->
+      <g stroke="#3d3a34" stroke-width="3.5" stroke-linejoin="round">
+        <path d="M-10 252 Q90 196 190 252 Z" fill="#bfe3c6"/>
+        <path d="M610 252 Q700 188 810 252 Z" fill="#a9d8b4"/>
+        <rect x="688" y="168" width="10" height="42" fill="#a9744f"/>
+        <path d="M693 168 q-34-26-52-8 M693 168 q0-38 22-44 M693 168 q36-22 50-2" fill="none" stroke="#4a9a8c" stroke-width="7" stroke-linecap="round"/>
+        <path d="M52 222 q10-30 30-34 M82 188 q22 2 30 22" fill="none" stroke="#4a9a8c" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <!-- bridge -->
+      <g stroke="#3d3a34" stroke-width="3">
+        <path d="M150 248 Q400 216 650 248" fill="none" stroke="#fffdf7" stroke-width="10"/>
+        <path d="M150 248 Q400 216 650 248" fill="none"/>
+        <line x1="250" y1="240" x2="250" y2="262"/><line x1="400" y1="232" x2="400" y2="262"/><line x1="550" y1="240" x2="550" y2="262"/>
+      </g>
+      <!-- ship -->
+      <g class="boat" stroke="#3d3a34" stroke-width="3.5" stroke-linejoin="round">
+        <path d="M215 336 L585 336 L545 388 L268 388 Z" fill="#3d3a34"/>
+        <path d="M215 336 L585 336 L572 356 L232 356 Z" fill="#f28b82"/>
+        <rect x="262" y="288" width="290" height="48" rx="10" fill="#fffdf7"/>
+        <rect x="292" y="252" width="230" height="38" rx="10" fill="#fffdf7"/>
+        <rect x="330" y="220" width="150" height="34" rx="10" fill="#fffdf7"/>
+        <path d="M492 220 L528 220 L520 252 L492 252 Z" fill="#f28b82"/>
+        <g fill="#a8d8ea" stroke-width="2.5">
+          <circle cx="292" cy="312" r="8"/><circle cx="330" cy="312" r="8"/><circle cx="368" cy="312" r="8"/>
+          <circle cx="406" cy="312" r="8"/><circle cx="444" cy="312" r="8"/><circle cx="482" cy="312" r="8"/><circle cx="520" cy="312" r="8"/>
+          <rect x="316" y="264" width="26" height="14" rx="4"/><rect x="356" y="264" width="26" height="14" rx="4"/>
+          <rect x="396" y="264" width="26" height="14" rx="4"/><rect x="436" y="264" width="26" height="14" rx="4"/>
+        </g>
+        <path d="M405 220 v-34" stroke-linecap="round"/>
+        <path d="M405 186 l34 9 -34 10 z" fill="#f7d08a"/>
+      </g>
+      <g fill="none" stroke="#fffdf7" stroke-width="6" stroke-linecap="round" opacity=".85">
+        <path class="wave" d="M40 398 q24-14 48 0 t48 0 t48 0"/>
+        <path class="wave wave2" d="M560 404 q24-14 48 0 t48 0 t48 0"/>
+        <path class="wave" d="M300 412 q24-14 48 0 t48 0"/>
+      </g>
+    </svg>
+    <div class="rainlayer" id="rainlayer" aria-hidden="true"></div>
+    <div class="hero-cap">
+      <span class="wx-note" id="wxNote">出發日天氣：尚未進入預報範圍</span>
+      <div class="wx-switch" role="group" aria-label="天氣動畫預覽">
+        <button type="button" data-wx="sun" aria-pressed="true">晴</button>
+        <button type="button" data-wx="cloud" aria-pressed="false">陰</button>
+        <button type="button" data-wx="rain" aria-pressed="false">雨</button>
       </div>
     </div>
   </div>
 
-  <!-- ==========================================
-       JavaScript：行程資料、手繪SVG圖庫、倒數計時與互動邏輯
-       ========================================== -->
-  <script>
-    // ------------------------------------------
-    // 1. 每日專屬手繪繪本風 SVG 圖庫 (3px 墨灰線條 + 四色平塗)
-    // ------------------------------------------
-    const dayIllustrations = [
-      // Day 1: 基隆港啟航・郵輪與音符行李箱
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="基隆港郵輪啟航與行李箱插圖">
-        <rect x="8" y="8" width="244" height="134" rx="12" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-        <circle cx="205" cy="46" r="22" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-        <path d="M25 105 V60 L50 45 V105" fill="none" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-        <rect x="18" y="95" width="55" height="14" rx="4" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
-        <g class="anim-ship">
-          <path d="M90 72 H215 L198 112 H90 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <rect x="102" y="54" width="82" height="20" rx="6" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-          <rect x="115" y="38" width="26" height="18" rx="4" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-          <circle cx="122" cy="88" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="142" cy="88" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="162" cy="88" r="5" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-        <rect x="42" y="72" width="32" height="38" rx="6" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
-        <path d="M51 72 V62 H65 V72" fill="none" stroke="#3E3A39" stroke-width="3"/>
-        <circle cx="58" cy="90" r="6" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-        <path d="M8 112 Q40 102 72 112 T136 112 T200 112 T252 112 V142 H8 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-      </svg>`,
+  <div class="title-block">
+    <div class="route-line"><b>基隆</b><span class="dot"></span><b>宮古島</b><span class="dot"></span><b>那霸</b><span class="dot"></span><b>石垣島</b><span class="dot"></span><b>基隆</b></div>
+    <h1>MSC 榮耀號 · 沖繩跳島之旅</h1>
+    <div class="subtitle">2026 年 12 月 28 日（一）— 2027 年 1 月 1 日（五）· 五天四夜跨年航程</div>
+  </div>
 
-      // Day 2: 宮古島・伊良部大橋、海龜與雪鹽霜淇淋
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="宮古島伊良部大橋與海龜雪鹽霜淇淋插圖">
-        <rect x="8" y="8" width="244" height="134" rx="12" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-        <path d="M8 92 Q50 84 92 92 T176 92 T252 92 V142 H8 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-        <path d="M12 92 Q95 45 185 92" fill="none" stroke="#3E3A39" stroke-width="4" stroke-linecap="round"/>
-        <path d="M12 98 Q95 51 185 98" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-        <line x1="60" y1="76" x2="60" y2="95" stroke="#3E3A39" stroke-width="3"/>
-        <line x1="95" y1="69" x2="95" y2="92" stroke="#3E3A39" stroke-width="3"/>
-        <line x1="130" y1="76" x2="130" y2="95" stroke="#3E3A39" stroke-width="3"/>
-        <g class="anim-bob" transform="translate(55, 102)">
-          <ellipse cx="28" cy="16" rx="20" ry="13" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
-          <circle cx="52" cy="14" r="8" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
-          <circle cx="54" cy="12" r="2" fill="#3E3A39"/>
-          <path d="M18 6 L28 16 L38 6" fill="none" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-        <g class="anim-ship" transform="translate(188, 32)">
-          <polygon points="12,48 28,88 44,48" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <circle cx="28" cy="42" r="16" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-          <path d="M16 32 Q28 14 40 32 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-        </g>
-      </svg>`,
+  <div class="facts">
+    <div class="fact"><div class="k">房號</div><div class="v">13069</div></div>
+    <div class="fact"><div class="k">出發</div><div class="v">12/28 基隆</div></div>
+    <div class="fact"><div class="k">靠港</div><div class="v">3 座島</div></div>
+    <div class="fact"><div class="k">岸上交通</div><div class="v">團體包車</div></div>
+  </div>
 
-      // Day 3: 沖繩那霸・首里城守禮門、波上宮與扶桑花
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="沖繩那霸守禮門與扶桑花插圖">
-        <rect x="8" y="8" width="244" height="134" rx="12" fill="#F6D27A" stroke="#3E3A39" stroke-width="2.5"/>
-        <path d="M8 110 Q130 96 252 110 V142 H8 Z" fill="#B9DAA5" stroke="#3E3A39" stroke-width="3"/>
-        <g class="anim-bob">
-          <line x1="75" y1="55" x2="75" y2="118" stroke="#F2A497" stroke-width="8"/>
-          <line x1="75" y1="55" x2="75" y2="118" stroke="#3E3A39" stroke-width="3"/>
-          <line x1="155" y1="55" x2="155" y2="118" stroke="#F2A497" stroke-width="8"/>
-          <line x1="155" y1="55" x2="155" y2="118" stroke="#3E3A39" stroke-width="3"/>
-          <path d="M45 58 Q115 44 185 58 L175 46 H55 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M60 38 Q115 26 170 38 L158 26 H72 Z" fill="#F2A497" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <rect x="92" y="38" width="46" height="14" rx="3" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-        <g class="anim-sun" style="transform-origin: 215px 65px;">
-          <circle cx="215" cy="52" r="11" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="227" cy="62" r="11" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="222" cy="76" r="11" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="207" cy="76" r="11" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="203" cy="62" r="11" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-          <circle cx="215" cy="65" r="6" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-      </svg>`,
+  <h2 class="sec">五天總覽</h2>
+  <p class="sec-sub">點任一天，直接跳到當日時間軸。第二天與第四天已改為團體包車。</p>
+  <div class="daycards" id="daycards"></div>
 
-      // Day 4: 石垣島川平灣玻璃船、石垣牛＆跨年煙火
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="石垣島川平灣玻璃船與跨年煙火插圖">
-        <rect x="8" y="8" width="244" height="134" rx="12" fill="#B9DAA5" stroke="#3E3A39" stroke-width="2.5"/>
-        <path d="M8 95 Q70 85 130 95 T252 95 V142 H8 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-        <g class="anim-sun" style="transform-origin: 62px 45px;">
-          <circle cx="62" cy="45" r="18" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-dasharray="6 4"/>
-          <circle cx="62" cy="45" r="8" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-        <rect x="150" y="20" width="88" height="28" rx="10" fill="#F2A497" stroke="#3E3A39" stroke-width="3"/>
-        <text x="194" y="39" text-anchor="middle" fill="#3E3A39" font-size="14" font-weight="bold" font-family="Huninn, sans-serif">2026➔2027</text>
-        <g class="anim-ship">
-          <path d="M75 88 H185 L170 112 H90 Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <path d="M88 64 H172 L165 88 H95 Z" fill="#F6D27A" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round"/>
-          <rect x="112" y="94" width="36" height="10" rx="4" fill="#A8D3E6" stroke="#3E3A39" stroke-width="2.5"/>
-        </g>
-      </svg>`,
+  <div class="note"><strong>包車提醒：</strong>宮古島 12/29 包車 10:00–17:00、石垣島 12/31 包車 10:30–17:30。集合地點與司機聯絡方式出發前再向業者確認；西南纜車、八重山民俗村為自費項目。</div>
 
-      // Day 5: 元旦曙光・返抵基隆港與滿滿戰利品
-      `<svg viewBox="0 0 260 150" class="w-full h-auto" role="img" aria-label="2027元旦海上日出與快樂返家插圖">
-        <rect x="8" y="8" width="244" height="134" rx="12" fill="#F2A497" stroke="#3E3A39" stroke-width="2.5"/>
-        <g class="anim-bob">
-          <circle cx="130" cy="95" r="44" fill="#F6D27A" stroke="#3E3A39" stroke-width="3"/>
-          <circle cx="118" cy="76" r="3" fill="#3E3A39"/>
-          <circle cx="142" cy="76" r="3" fill="#3E3A39"/>
-          <path d="M122 85 Q130 92 138 85" fill="none" stroke="#3E3A39" stroke-width="2.5" stroke-linecap="round"/>
-        </g>
-        <path d="M8 95 Q65 86 130 95 T252 95 V142 H8 Z" fill="#A8D3E6" stroke="#3E3A39" stroke-width="3"/>
-        <rect x="75" y="106" width="110" height="24" rx="8" fill="#FFFCF6" stroke="#3E3A39" stroke-width="3"/>
-        <text x="130" y="123" text-anchor="middle" fill="#3E3A39" font-size="13" font-weight="bold" font-family="Huninn, sans-serif">HAPPY 2027 🌅</text>
-      </svg>`
-    ];
+  <p class="foot">
+    購票來源：<a href="https://asiayo.com/zh-tw/cruise/item/45840/" target="_blank" rel="noopener">AsiaYo 郵輪商品頁</a><br>
+    <button class="btn ghost small" id="downloadBtn" type="button" style="margin-top:10px">下載這頁（msc.html）</button>
+  </p>
+</section>
 
-    // ------------------------------------------
-    // 2. 5天4夜完整行程資料庫 (預訂 #73476850・房號 #13069・報到 13:30)
-    // ------------------------------------------
-    const itineraryData = [
-      {
-        dayLabel: "Day 1 ・ 2026/12/28 (週一)",
-        weatherTag: "⚓ 13:30報到・18:00啟航",
-        bannerBg: "bg-yamabuki",
-        tabColor: "bg-coral",
-        title: "基隆港登船・探索榮耀大道與啟航派對",
-        summary: "13:30 報到開放後帶著愉快心情登上 17.2 萬噸海上宮殿（房號 13069）！漫步 96 公尺 LED 天幕「榮耀大道」，在甲板吹海風欣賞港都夕陽。",
-        events: [
-          {
-            time: "13:00",
-            title: "抵達基隆港西岸旅客碼頭・托運行李",
-            desc: "將釘好 MSC 專屬行李條（預訂 #73476850 / 房號 13069）的大件行李交由碼頭工作人員托運直達艙房門口，隨身攜帶護照正本、船票與貴重物品。",
-            transport: "🚕 台鐵 / 計程車",
-            transportColor: "bg-yamabuki",
-            mustGo: false
-          },
-          {
-            time: "13:30",
-            title: "報到開放！辦理登船手續・領取專屬船卡 (Cruise Card)",
-            desc: "13:30 報到開放後通過安檢與海關查驗，踏上 MSC 地中海榮耀號！前往 13069 艙房領取船卡（兼具房卡、船上消費卡與上下船識別證）。",
-            transport: "🚶 碼頭步行",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          },
-          {
-            time: "15:00",
-            title: "15樓市集自助餐廳下午茶 ＆ 96米榮耀大道巡禮",
-            desc: "先到 15 樓享用現烤披薩與午茶甜點，接著前往 6 樓漫步 80 公尺 LED 天幕「榮耀大道」，並連上船內 Wi-Fi 預約倫敦大劇院表演！",
-            transport: "🚶 船內探索",
-            transportColor: "bg-aqua",
-            mustGo: true
-          },
-          {
-            time: "16:30",
-            title: "全船旅客救生演習 (Muster Drill)",
-            desc: "依船卡上標示的集合站（Muster Station）完成安全演習，這是每位郵輪旅客的必要程序喔！",
-            transport: "📢 全船廣播",
-            transportColor: "bg-yamabuki",
-            mustGo: false
-          },
-          {
-            time: "18:00",
-            title: "基隆港鳴笛啟航！15樓甲板啟航派對",
-            desc: "郵輪緩緩駛出基隆港，跟隨娛樂團隊在泳池甲板隨音樂搖擺，飽覽基隆港夕陽與璀璨燈火。",
-            transport: "🚢 郵輪啟航",
-            transportColor: "bg-aqua",
-            mustGo: true
-          },
-          {
-            time: "19:30",
-            title: "主餐廳歐式歡迎晚宴 ＆ 倫敦大劇院歌舞大秀",
-            desc: "依船卡指定餐廳與梯次享用精緻三道式歐陸晚宴，餐後前往倫敦大劇院欣賞百老匯級聲光大秀。",
-            transport: "🎭 船上娛樂",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          }
-        ]
-      },
-      {
-        dayLabel: "Day 2 ・ 2026/12/29 (週二)",
-        weatherTag: "🏖️ 08:00-18:00 停靠宮古島",
-        bannerBg: "bg-aqua",
-        tabColor: "bg-aqua",
-        title: "宮古島跳島・邂逅奇蹟「宮古藍」海景",
-        summary: "早晨緩緩駛入宮古島平良港！踏上被譽為東洋第一白沙灘的「與那霸前濱」，馳騁伊良部大橋，品嚐濃郁雪鹽霜淇淋。",
-        events: [
-          {
-            time: "08:00",
-            title: "抵達宮古島平良港・辦理岸上觀光下船",
-            desc: "請務必攜帶「船卡」與「護照影本 1 份」及日本入境卡依序下船，開啟夢幻宮古藍一日遊。",
-            transport: "🚢 郵輪靠岸",
-            transportColor: "bg-aqua",
-            mustGo: false
-          },
-          {
-            time: "09:30",
-            title: "與那霸前濱海灘 (Yonaha Maehama Beach)",
-            desc: "綿延 7 公里的純白細緻沙灘與漸層透明的「宮古藍」海水交織，被譽為東洋第一美海灘，隨手拍都像明信片！",
-            transport: "🚕 包車 / 計程車",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "11:00",
-            title: "伊良部大橋海上兜風 ＆ 牧山展望台",
-            desc: "穿越全長 3,540 公尺的日本最長免費跨海大橋，彷彿開車飛馳在果凍海面上，登展望台俯瞰壯闊海景。",
-            transport: "🚕 跨海兜風",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "12:30",
-            title: "宮古牛燒肉／古謝宮古蕎麥麵 ＆ 雪鹽霜淇淋",
-            desc: "午餐品嚐入口即化的宮古牛或道地沖繩宮古そば；甜點必吃「雪鹽製鹽所」鹹甜交織的雪鹽霜淇淋灑上繽紛調味鹽！",
-            transport: "🍦 美食巡禮",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          },
-          {
-            time: "15:00",
-            title: "砂山海灘海蝕拱門 ＆ 唐吉訶德宮古島店採買",
-            desc: "造訪天然海蝕洞秘境沙灘，回程順道逛藥妝與宮古島限定黑糖、雪鹽金楚糕伴手禮。",
-            transport: "🚌 岸上包車",
-            transportColor: "bg-yamabuki",
-            mustGo: false
-          },
-          {
-            time: "17:00",
-            title: "返回平良港碼頭登船（18:00 準時啟航）",
-            desc: "最遲請於啟航前 1 小時回到船上。晚間可換上優雅服飾，在施華洛世奇水晶旋梯拍攝紀念美照！",
-            transport: "🚢 郵輪航行",
-            transportColor: "bg-aqua",
-            mustGo: true
-          }
-        ]
-      },
-      {
-        dayLabel: "Day 3 ・ 2026/12/30 (週三)",
-        weatherTag: "🌺 07:00-19:00 停靠沖繩那霸",
-        bannerBg: "bg-coral",
-        tabColor: "bg-yamabuki",
-        title: "沖繩那霸・波上宮海景神社與國際通血拼",
-        summary: "郵輪停靠交通超便利的那霸港！早上參拜懸崖上的波上宮、巡禮首里城守禮門，下午在國際通與百貨盡情採買美食與伴手禮。",
-        events: [
-          {
-            time: "07:00",
-            title: "抵達沖繩那霸港郵輪碼頭",
-            desc: "在 15 樓自助餐廳看著那霸港海景吃早餐，帶齊船卡與護照影本輕鬆下船。",
-            transport: "🚢 郵輪靠岸",
-            transportColor: "bg-aqua",
-            mustGo: false
-          },
-          {
-            time: "08:30",
-            title: "波上宮（懸崖上的琉球八社之首）",
-            desc: "距離那霸碼頭超近！佇立在珊瑚礁懸崖上的朱紅神社，別忘了買一個可愛的沖繩紅型書包御守與戀愛御守。",
-            transport: "🚶 步行 / 計程車",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          },
-          {
-            time: "10:00",
-            title: "首里城公園・守禮門 ＆ 金城町石疊道",
-            desc: "搭乘沖繩都市單軌電車（Yui-Rail）前往首里站，在兩千日圓紙鈔上的「守禮門」前合影，感受琉球王國歷史底蘊。",
-            transport: "🚝 單軌電車",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          },
-          {
-            time: "12:30",
-            title: "第一牧志公設市場海鮮 ＆ 豬肉蛋飯糰",
-            desc: "品嚐現挑現料理的沖繩龍蝦、夜光貝與阿咕豬，再來一顆熱騰騰的苦瓜天婦羅豬肉蛋飯糰！",
-            transport: "🚶 市場漫步",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "14:30",
-            title: "國際通奇蹟一哩商店街 ＆ 新都心 / PARCO CITY",
-            desc: "買齊御菓子御殿紅芋塔、Calbee+ 現炸紫薯薯條、Blue Seal 冰淇淋與各式藥妝電器。",
-            transport: "🚝 單軌 / 巴士",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          },
-          {
-            time: "17:30",
-            title: "返回那霸港登船（19:00 啟航）＆ 船上白色派對",
-            desc: "返回溫暖郵輪享用晚餐，晚間穿上準備好的白色服飾，參加 MSC 最受歡迎的甲板「白色派對 (White Party)」！",
-            transport: "🚢 郵輪航行",
-            transportColor: "bg-aqua",
-            mustGo: true
-          }
-        ]
-      },
-      {
-        dayLabel: "Day 4 ・ 2026/12/31 (週四・跨年夜)",
-        weatherTag: "🎆 09:00-19:00 石垣島＋海上跨年",
-        bannerBg: "bg-wakatake",
-        tabColor: "bg-wakatake",
-        title: "石垣島川平灣絕景・炭火石垣牛＆跨年倒數派對",
-        summary: "2026 最後一天在米其林三星景點「川平灣」搭玻璃船賞珊瑚，大啖頂級石垣牛燒肉！夜晚在榮耀號上迎接 2027 跨年倒數狂歡！",
-        events: [
-          {
-            time: "09:00",
-            title: "抵達石垣島新港碼頭",
-            desc: "上午 9 點抵達八重山群島主島「石垣島」，準備展開自然絕景與和牛美食之旅。",
-            transport: "🚢 郵輪靠岸",
-            transportColor: "bg-aqua",
-            mustGo: false
-          },
-          {
-            time: "10:00",
-            title: "川平灣 (Kabira Bay) 搭乘玻璃底船",
-            desc: "榮獲《米其林綠色指南》三星最高評價！翡翠綠海水清澈見底，搭乘玻璃船近距離欣賞五彩珊瑚礁與小丑魚。",
-            transport: "🚕 包車 / 巴士",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "12:30",
-            title: "極品石垣牛炭火燒肉午餐（金城燒肉／石垣屋）",
-            desc: "來到石垣島絕對不能錯過的夢幻和牛！大理石般油花在炭火上滋滋作響，每一口都是幸福滋味。",
-            transport: "🚕 岸上包車",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "14:45",
-            title: "玉取崎展望台看海 或 民俗村松鼠猴互動",
-            desc: "登高眺望太平洋與東海交會的漸層海灣，或前往石垣島鍾乳洞、八重山民俗村體驗三線琴文化。",
-            transport: "🚕 岸上包車",
-            transportColor: "bg-yamabuki",
-            mustGo: false
-          },
-          {
-            time: "16:15",
-            title: "石垣公設市場 ＆ 730交叉口採買「邊銀食堂辣油」",
-            desc: "把握最後岸上採買時光！必買香氣迷人的石垣島辣油、黑糖花生與海鹽點心。",
-            transport: "🚶 市區漫步",
-            transportColor: "bg-wakatake",
-            mustGo: true
-          },
-          {
-            time: "17:30",
-            title: "返回石垣港登船（19:00 啟航返台）",
-            desc: "告別沖繩群島，晚上享用豐盛跨年大餐；記得在睡前將整理好的托運行李貼條放置房門外（或明早自行攜帶下船）。",
-            transport: "🚢 郵輪返航",
-            transportColor: "bg-aqua",
-            mustGo: false
-          },
-          {
-            time: "22:30",
-            title: "🎉 2026 ➔ 2027 榮耀大道＆泳池甲板跨年倒數派對！",
-            desc: "全船最沸騰的時刻！在 80 公尺 LED 巨型天幕與星空甲板下，與數千名旅客一起倒數「5、4、3、2、1 Happy New Year!」",
-            transport: "🎆 跨年狂歡",
-            transportColor: "bg-coral",
-            mustGo: true
-          }
-        ]
-      },
-      {
-        dayLabel: "Day 5 ・ 2027/01/01 (週五・元旦)",
-        weatherTag: "🌅 07:00 返抵基隆港",
-        bannerBg: "bg-yamabuki",
-        tabColor: "bg-coral",
-        title: "2027 元旦海上第一道曙光・返抵溫暖的家",
-        summary: "在太平洋海面上迎接 2027 年元旦日出！享用完郵輪早餐後緩緩駛入基隆港，帶著滿滿的沖繩三島回憶與戰利品平安返家。",
-        events: [
-          {
-            time: "06:15",
-            title: "15-16樓甲板迎接 2027 元旦第一道海上曙光",
-            desc: "早起披上保暖外套到甲板，看金色朝陽從海平面緩緩升起，許下 2027 新年新希望！",
-            transport: "🌅 海上日出",
-            transportColor: "bg-yamabuki",
-            mustGo: true
-          },
-          {
-            time: "07:00",
-            title: "緩緩駛入基隆港・享用元旦活力早餐",
-            desc: "前往主餐廳或 15 樓市集自助餐廳享用熱騰騰的咖啡、歐姆蛋與可頌早餐，順便檢查 13069 房內保險箱與隨身物品。",
-            transport: "🚢 郵輪抵港",
-            transportColor: "bg-aqua",
-            mustGo: false
-          },
-          {
-            time: "08:30",
-            title: "依序辦理離船手續 ＆ 領取行李過海關",
-            desc: "確認船卡帳單結清後，依廣播梯次刷船卡離船（船卡可帶回家做紀念喔！），於航廈提領大件行李。",
-            transport: "🚶 碼頭步行",
-            transportColor: "bg-wakatake",
-            mustGo: false
-          },
-          {
-            time: "10:00",
-            title: "滿載跨年回憶與沖繩伴手禮，平安賦歸",
-            desc: "從基隆港搭乘台鐵、客運或計程車返回溫暖的家，期待下一趟美好的旅行！",
-            transport: "🚕 台鐵 / 計程車",
-            transportColor: "bg-yamabuki",
-            mustGo: false
-          }
-        ]
-      }
-    ];
+<!-- ================= 每日行程 ================= -->
+<section class="panel" id="panel-days" aria-label="每日行程">
+  <h2 class="sec" style="margin-top:6px">每日行程</h2>
+  <p class="sec-sub">切換日期看時間軸；景點之間標示交通方式。未標示時刻的停靠點依序進行，停留時間為原行程規劃。</p>
+  <div class="dates" id="dates"></div>
+  <div id="dayView"></div>
+</section>
 
-    // ------------------------------------------
-    // 3. 預設待辦清單資料
-    // ------------------------------------------
-    const defaultChecklist = [
-      { id: "c1", category: "證件財務", text: "護照正本（效期需滿 6 個月以上，2027/07 後到期）", done: false },
-      { id: "c2", category: "證件財務", text: "護照個人資料頁 A4 影本 2 份（岸上觀光必備！）", done: false },
-      { id: "c3", category: "證件財務", text: "紙本郵輪船票（預訂 #73476850）＆ 行李條（房號 13069）", done: false },
-      { id: "c4", category: "證件財務", text: "綁定船卡用之信用卡（Visa / Master / JCB）＋ 日幣現金", done: false },
-      { id: "c5", category: "郵輪生活", text: "牙刷、牙膏、室內拖鞋、梳子（郵輪環保不主動提供）", done: false },
-      { id: "c6", category: "郵輪生活", text: "白色派對服裝 1 套 ＆ 船長之夜正式晚宴服裝", done: false },
-      { id: "c7", category: "郵輪生活", text: "泳衣、泳帽、防滑拖鞋（亞利桑那水上樂園＆溫水池）", done: false },
-      { id: "c8", category: "郵輪生活", text: "個人常備藥（暈船藥、腸胃藥、感冒藥、OK繃）", done: false },
-      { id: "c9", category: "郵輪生活", text: "無防突波/無延長線功能之轉接頭（嚴禁帶延長線與熨斗）", done: false },
-      { id: "c10", category: "郵輪生活", text: "手機先下載《MSC for Me》App（登船後連船內Wi-Fi預約大秀）", done: false },
-      { id: "c11", category: "岸上觀光", text: "日本 3~4 日 eSIM 或漫遊網卡（宮古島、那霸、石垣島使用）", done: false },
-      { id: "c12", category: "岸上觀光", text: "防風薄外套、太陽眼鏡、晴雨兩用摺疊傘、好走的鞋", done: false }
-    ];
+<!-- ================= 待辦 ================= -->
+<section class="panel" id="panel-todo" aria-label="待辦事項">
+  <h2 class="sec" style="margin-top:6px">待辦事項</h2>
+  <p class="sec-sub">點標題展開說明；點方框標記完成（僅在本次開啟期間顯示）。</p>
+  <div class="card" id="todoList"></div>
+</section>
 
-    // 狀態管理
-    let currentDayIndex = 0;
-    let currentChecklistFilter = 'all';
-    let checklistItems = [];
+<!-- ================= 記帳 ================= -->
+<section class="panel" id="panel-money" aria-label="記帳">
+  <h2 class="sec" style="margin-top:6px">記帳</h2>
+  <p class="sec-sub">新增花費後自動加總，日圓依下方匯率換算台幣（本次開啟期間暫存，離開即清除）。</p>
+  <div class="card" style="margin-bottom:12px">
+    <div class="total"><span style="font-weight:900">總支出（換算台幣）</span><span class="amt" id="totalAmt">NT$ 0</span></div>
+    <label class="f" style="margin-top:10px">匯率：1 日圓 ＝ 多少台幣（2026/12/19 參考值，可自行修改）
+      <input id="fxRate" type="number" step="0.0001" min="0" value="0.2047" inputmode="decimal">
+    </label>
+  </div>
+  <div class="card" style="margin-bottom:12px">
+    <form class="grid" id="expForm">
+      <label class="f">日期
+        <select id="expDate">
+          <option value="12/28">12/28 基隆</option><option value="12/29">12/29 宮古島</option>
+          <option value="12/30">12/30 那霸</option><option value="12/31">12/31 石垣島</option>
+          <option value="1/1">1/1 基隆</option>
+        </select>
+      </label>
+      <label class="f">分類
+        <select id="expCat"><option>餐飲</option><option>交通</option><option>購物</option><option>住宿</option><option>門票</option><option>其他</option></select>
+      </label>
+      <label class="f full">項目<input id="expName" type="text" placeholder="例如：MaxValu 超市採買" required></label>
+      <label class="f">金額<input id="expAmt" type="number" min="0" step="any" inputmode="decimal" placeholder="0" required></label>
+      <label class="f">幣別
+        <select id="expCur"><option value="JPY">日圓 ¥</option><option value="TWD">台幣 NT$</option></select>
+      </label>
+      <label class="f full">誰付的<input id="expPayer" type="text" placeholder="例如：我"></label>
+      <button class="btn full" type="submit">新增花費</button>
+    </form>
+  </div>
+  <div class="card" id="expList"><div class="empty">還沒有紀錄，出發後把第一筆花費加進來。</div></div>
+</section>
 
-    // ------------------------------------------
-    // 4. 日期切換與時間軸渲染（含彈跳動畫）
-    // ------------------------------------------
-    function selectDay(index) {
-      currentDayIndex = index;
-      const day = itineraryData[index];
+<!-- ================= 願望清單 ================= -->
+<section class="panel" id="panel-wish" aria-label="願望清單">
+  <h2 class="sec" style="margin-top:6px">景點 · 美食 · 購物願望清單</h2>
+  <p class="sec-sub">依分類或地區篩選；「加入行程」會把該點放進對應日期的時間軸（本次開啟期間有效）。</p>
+  <div class="filters" id="wishFilters"></div>
+  <div class="wish-grid" id="wishGrid"></div>
+  <div class="card" style="margin-top:14px">
+    <form class="grid" id="wishForm">
+      <label class="f full">想去的點<input id="wishName" type="text" placeholder="例如：國際通藥妝" required></label>
+      <label class="f">分類
+        <select id="wishCat"><option>景點</option><option>美食</option><option>購物</option></select>
+      </label>
+      <label class="f">地區
+        <select id="wishArea"><option>宮古島</option><option>那霸</option><option>石垣島</option><option>船上</option></select>
+      </label>
+      <button class="btn full" type="submit">加入願望清單</button>
+    </form>
+    <p class="session-note">新增的願望僅在本次開啟期間顯示。</p>
+  </div>
+</section>
+</main>
 
-      for (let i = 0; i < itineraryData.length; i++) {
-        const tabBtn = document.getElementById(`day-tab-${i}`);
-        if (!tabBtn) continue;
-        if (i === index) {
-          tabBtn.className = `ehon-btn py-2.5 px-1 text-center ${day.tabColor} -translate-y-1 shadow-[4px_4px_0px_#3E3A39]`;
-          tabBtn.setAttribute('aria-selected', 'true');
-        } else {
-          tabBtn.className = `ehon-btn py-2.5 px-1 text-center bg-washi hover:bg-paper`;
-          tabBtn.setAttribute('aria-selected', 'false');
-        }
-      }
+<nav class="bottom" aria-label="分頁導覽">
+  <button type="button" data-tab="home" aria-selected="true"><span class="badge b1"><svg viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6h-6v6H4z"/></svg></span>首頁</button>
+  <button type="button" data-tab="days" aria-selected="false"><span class="badge b2"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/></svg></span>行程</button>
+  <button type="button" data-tab="todo" aria-selected="false"><span class="badge b3"><svg viewBox="0 0 24 24"><path d="M5 12l4 4L19 6"/><path d="M4 20h16"/></svg></span>待辦</button>
+  <button type="button" data-tab="money" aria-selected="false"><span class="badge b4"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 7v10M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2.2 0 3 6 1.6 6 4.1 0 1.3-1.3 2.2-3 2.2-1.4 0-2.6-.6-3.2-1.7"/></svg></span>記帳</button>
+  <button type="button" data-tab="wish" aria-selected="false"><span class="badge b5"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.5-9-9c-1.2-2.8.6-6 3.8-6C9.4 5 11 6.4 12 8c1-1.6 2.6-3 5.2-3 3.2 0 5 3.2 3.8 6-2 4.5-9 9-9 9z"/></svg></span>願望</button>
+</nav>
 
-      const cardContainer = document.getElementById('itineraryCardContainer');
-      cardContainer.classList.remove('anim-bounce-in');
-      void cardContainer.offsetWidth;
-      cardContainer.classList.add('anim-bounce-in');
+<script>
+var DAYS=[
+ {date:"12/28",week:"週一",place:"基隆登船",color:"var(--pink)",
+  summary:"抵達基隆港辦理登船，入住 13069 房，晚上在船上跨出旅程第一步。",
+  head:"基隆 → 海上", headSub:"登船日 · 登船與啟航時刻依船票及船公司公告",
+  sleep:"住宿：MSC 榮耀號 · 房號 13069",
+  stops:[
+   {t:"抵達基隆港",tags:[["time","依船票時間"]],p:"攜帶護照與登船文件，預留排隊安檢時間。"},
+   {leg:"步行",legNote:"碼頭 → 登船櫃檯"},
+   {t:"辦理登船 · 入住 13069 房",tags:[["stay","房號 13069"]],p:"放好行李後先確認救生演習集合點與船上消費方式。"},
+   {leg:"步行",legNote:"船上自由活動"},
+   {t:"熟悉船上設施 · 晚餐",p:"甲板看基隆港夜景，確認隔天宮古島集合與包車聯絡方式。"},
+   {leg:"郵輪",legNote:"基隆啟航（時刻依船公司公告）"},
+   {t:"海上航行",anchor:true,p:"前往宮古島，今晚早點休息。"}
+  ]},
+ {date:"12/29",week:"週二",place:"宮古島",color:"var(--sky)",
+  summary:"08:00 抵達、18:00 啟航。團體包車 10:00–17:00 走伊良部大橋、展望臺、海灘與超市。",
+  head:"宮古島 · 團體包車日", headSub:"08:00 抵達 ～ 18:00 啟航 · 包車 10:00–17:00",
+  sleep:"住宿：MSC 榮耀號 · 房號 13069",
+  note:"原共乘巴士 A 行程改為團體包車，停靠順序與停留時間沿用原規劃；景點門票與個人餐費依包車約定，西南纜車為自費單程。",
+  stops:[
+   {t:"抵達宮古島港",anchor:true,tags:[["time","08:00 抵達"]],p:"下船後預留通關與集合時間。"},
+   {leg:"步行",legNote:"港口 → 包車集合點（出發前確認）"},
+   {t:"團體包車出發",anchor:true,tags:[["time","10:00 出發"]],p:"全日包車至 17:00，中文導遊與行車保險依業者約定確認。"},
+   {leg:"團體包車",charter:true,legNote:"前往伊良部大橋"},
+   {t:"伊良部大橋車上導覽",tags:[["stay","停留約 10 分"]],p:"在車上欣賞跨海大橋與兩側海色。"},
+   {leg:"團體包車",charter:true,legNote:"伊良部大橋 → 牧山展望臺"},
+   {t:"牧山展望臺",tags:[["stay","停留約 40 分"]],p:"俯瞰伊良部大橋與宮古藍海面。"},
+   {leg:"團體包車",charter:true,legNote:"牧山展望臺 → MaxValu 超市"},
+   {t:"MaxValu 超市購物",tags:[["stay","停留約 120 分"]],p:"採買伴手禮與零食，順便解決午餐（餐費自理）。"},
+   {leg:"團體包車",charter:true,legNote:"超市 → 前濱海灘"},
+   {t:"前濱海灘風景區",tags:[["stay","停留約 40 分"]],p:"白沙與漸層海水，拍照散步。"},
+   {leg:"團體包車",charter:true,legNote:"前濱海灘 → 西南纜車"},
+   {t:"西南纜車（自費單程）",tags:[["stay","約 40 分"],["pay","自費"]],p:"搭纜車俯瞰海岸，票價現場自理。"},
+   {leg:"團體包車",charter:true,legNote:"返回宮古島港"},
+   {t:"港口歡送 · 回船",tags:[["time","17:00 包車結束"]],p:"預留回船緩衝，勿壓線。"},
+   {leg:"郵輪",legNote:"18:00 啟航 → 那霸"},
+   {t:"啟航前往那霸",anchor:true,tags:[["time","18:00 啟航"]]}
+  ]},
+ {date:"12/30",week:"週三",place:"那霸",color:"var(--sun)",
+  summary:"那霸自由行日，靠港時刻依船公司公告；可從願望清單挑點加入。",
+  head:"那霸 · 自由行", headSub:"抵達與啟航時刻依船公司公告 · 行程自由安排",
+  sleep:"住宿：MSC 榮耀號 · 房號 13069",
+  note:"這天尚未排定包車。可先在「願望」分頁挑那霸的點加入，交通以計程車或步行銜接，並預留回船時間。",
+  stops:[
+   {t:"抵達那霸港",anchor:true,tags:[["time","時刻待公告"]],p:"下船前確認最晚回船時間（all aboard）。"},
+   {leg:"計程車／步行",legNote:"港口 → 市區（依目的地決定）"},
+   {t:"自由行程",p:"購物、用餐、散步自由安排；想去的點可從願望清單加入這天。"},
+   {leg:"計程車／步行",legNote:"市區 → 那霸港"},
+   {t:"回船 · 啟航",anchor:true,tags:[["time","時刻待公告"]],p:"前往石垣島。"}
+  ]},
+ {date:"12/31",week:"週四",place:"石垣島",color:"var(--mint)",
+  summary:"09:00 抵達、19:00 啟航。團體包車 10:30–17:30，公設市場、川平灣、鹽冰淇淋跨年日。",
+  head:"石垣島 · 團體包車日", headSub:"09:00 抵達 ～ 19:00 啟航 · 包車 10:30–17:30",
+  sleep:"住宿：MSC 榮耀號 · 房號 13069（船上跨年）",
+  note:"原共乘巴士 A 行程改為團體包車，停靠順序與停留時間沿用原規劃；八重山民俗村為自費，餐費自理。",
+  stops:[
+   {t:"抵達石垣島港",anchor:true,tags:[["time","09:00 抵達"]],p:"下船後預留通關與集合時間。"},
+   {leg:"步行",legNote:"港口 → 包車集合點（出發前確認）"},
+   {t:"團體包車出發",anchor:true,tags:[["time","10:30 出發"]],p:"全日包車至 17:30，中文導遊與行車保險依業者約定確認。"},
+   {leg:"團體包車",charter:true,legNote:"前往公設市場"},
+   {t:"公設市場 + 自行用餐",tags:[["stay","停留約 120 分"]],p:"市場逛買、在地小吃午餐（餐費自理）。"},
+   {leg:"團體包車",charter:true,legNote:"公設市場 → 川平灣"},
+   {t:"川平灣",tags:[["stay","停留約 60 分"]],p:"翡翠色海灣與小島群，石垣島代表景色。"},
+   {leg:"團體包車",charter:true,legNote:"川平灣 → 八重山民俗村"},
+   {t:"八重山民俗村（自費）",tags:[["stay","停留約 50 分"],["pay","自費"]],p:"傳統民家與松鼠猴，門票現場自理。"},
+   {leg:"團體包車",charter:true,legNote:"民俗村 → 米嚕米嚕"},
+   {t:"米嚕米嚕鹽冰淇淋 + 無敵海景",tags:[["stay","停留約 30 分"]],p:"鹽味冰淇淋配海景，跨年日小確幸。"},
+   {leg:"團體包車",charter:true,legNote:"米嚕米嚕 → 超市區"},
+   {t:"超市區購物",tags:[["stay","停留約 60 分"]],p:"最後採買伴手禮與船上跨年零食。"},
+   {leg:"團體包車",charter:true,legNote:"返回石垣島港"},
+   {t:"回船",tags:[["time","17:30 包車結束"]],p:"預留回船緩衝。"},
+   {leg:"郵輪",legNote:"19:00 啟航 → 基隆"},
+   {t:"啟航 · 船上跨年",anchor:true,tags:[["time","19:00 啟航"]],p:"在海上迎接 2027 年。"}
+  ]},
+ {date:"1/1",week:"週五",place:"返回基隆",color:"var(--lav)",
+  summary:"元旦抵達基隆，下船時刻依船公司公告，帶著伴手禮回家。",
+  head:"海上 → 基隆", headSub:"下船時刻依船公司公告",
+  sleep:"今晚回家睡自己的床",
+  stops:[
+   {t:"海上晨光 · 早餐",p:"整理行李，確認船上消費帳單。"},
+   {leg:"郵輪",legNote:"抵達基隆港（時刻依公告）"},
+   {t:"辦理下船",anchor:true,p:"依船公司分批下船指示，檢查護照與行李。"},
+   {leg:"步行／接駁",legNote:"基隆港 → 回家"},
+   {t:"平安到家",anchor:true,p:"旅程結束，新年快樂。"}
+  ]}
+];
 
-      const headerBanner = document.getElementById('dayHeaderBanner');
-      headerBanner.className = `ehon-box-sm p-4 mb-6 ${day.bannerBg}`;
-      document.getElementById('dayBadge').textContent = day.dayLabel;
-      document.getElementById('dayWeatherTag').textContent = day.weatherTag;
-      document.getElementById('dayTitle').textContent = day.title;
-      document.getElementById('daySummary').textContent = day.summary;
-      document.getElementById('daySvgContainer').innerHTML = dayIllustrations[index];
+var TODOS=[
+ ["確認護照效期與登船文件","護照、船票／登船證、身分證件影本分開存放；確認姓名拼音與訂單一致。"],
+ ["確認宮古島包車集合點","12/29 包車 10:00–17:00，事先向業者確認集合地點、司機聯絡方式與中文導遊安排。"],
+ ["確認石垣島包車集合點","12/31 包車 10:30–17:30，同樣確認集合點與聯絡方式，跨年日更要預留緩衝。"],
+ ["換日圓現金","超市、市場、纜車與民俗村門票多需現金；記帳分頁匯率參考 1 日圓 ≈ 0.2047 台幣（12/19）。"],
+ ["準備自費項目預算","西南纜車（宮古島）、八重山民俗村（石垣島）為自費，另備餐費與伴手禮預算。"],
+ ["網路：eSIM 或船上 Wi-Fi","海上訊號不穩，先決定靠港日網路方案，重要聯絡資訊離線存好。"],
+ ["那霸日想去的點先挑好","12/30 自由行，先在願望清單挑點並估交通，回船時間以船公司公告為準。"],
+ ["行李與保暖衣物","12 月底沖繩海風偏涼，甲板跨年記得帶外套；泳衣與暈船藥視需要準備。"]
+];
 
-      const timelineList = document.getElementById('timelineList');
-      timelineList.innerHTML = day.events.map((ev) => {
-        const dotBg = ev.mustGo ? 'bg-coral' : 'bg-yamabuki';
-        const mustBadge = ev.mustGo
-          ? `<span class="ehon-pill bg-coral px-2.5 py-0.5 text-xs font-bold inline-flex items-center gap-1">★ 必去</span>`
-          : '';
-        return `
-          <div class="relative group">
-            <span class="absolute -left-[35px] sm:-left-[43px] top-3 w-5 h-5 rounded-full ${dotBg} border-[3px] border-ink shadow-[2px_2px_0px_#3E3A39]"></span>
-            <div class="ehon-box-sm ${ev.mustGo ? 'bg-washi' : 'bg-paper'} p-3.5 sm:p-4">
-              <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="ehon-pill bg-ink text-washi px-2.5 py-0.5 text-xs sm:text-sm font-bold">${ev.time}</span>
-                  <span class="ehon-pill ${ev.transportColor} px-2.5 py-0.5 text-xs font-bold">${ev.transport}</span>
-                </div>
-                ${mustBadge}
-              </div>
-              <h4 class="text-base sm:text-lg font-bold leading-snug mb-1">${ev.title}</h4>
-              <p class="text-xs sm:text-sm font-bold leading-relaxed">${ev.desc}</p>
-            </div>
-          </div>
-        `;
-      }).join('');
+var WISHES=[
+ {name:"牧山展望臺",cat:"景點",area:"宮古島",desc:"俯瞰伊良部大橋與宮古藍，已排入 12/29 包車。",day:1},
+ {name:"前濱海灘",cat:"景點",area:"宮古島",desc:"白沙漸層海，已排入 12/29 包車。",day:1},
+ {name:"MaxValu 超市",cat:"購物",area:"宮古島",desc:"停留約 120 分鐘，伴手禮與零食一次買齊。",day:1},
+ {name:"川平灣",cat:"景點",area:"石垣島",desc:"翡翠海灣，已排入 12/31 包車。",day:3},
+ {name:"公設市場",cat:"美食",area:"石垣島",desc:"市場小吃與在地食材，午餐在此解決。",day:3},
+ {name:"米嚕米嚕鹽冰淇淋",cat:"美食",area:"石垣島",desc:"鹽味冰淇淋配無敵海景。",day:3},
+ {name:"國際通散步購物",cat:"購物",area:"那霸",desc:"自由行日的經典選項，藥妝與伴手禮集中。",day:2},
+ {name:"那霸在地食堂午餐",cat:"美食",area:"那霸",desc:"自由行日挑一家沖繩料理，塔可飯或沖繩麵。",day:2},
+ {name:"甲板看日出",cat:"景點",area:"船上",desc:"跨年航程的海上日出，記得帶外套。",day:4}
+];
+var AREA_DAY={"宮古島":1,"那霸":2,"石垣島":3,"船上":0};
 
-      document.getElementById('dayPageIndicator').textContent = `第 ${index + 1} / ${itineraryData.length} 天`;
-      document.getElementById('prevDayBtn').disabled = (index === 0);
-      document.getElementById('prevDayBtn').style.opacity = (index === 0) ? '0.45' : '1';
-      document.getElementById('nextDayBtn').disabled = (index === itineraryData.length - 1);
-      document.getElementById('nextDayBtn').style.opacity = (index === itineraryData.length - 1) ? '0.45' : '1';
+/* ---------- tabs ---------- */
+var navBtns=document.querySelectorAll("nav.bottom button");
+function showTab(name){
+  navBtns.forEach(function(b){b.setAttribute("aria-selected", b.dataset.tab===name ? "true":"false");});
+  document.querySelectorAll(".panel").forEach(function(p){p.classList.toggle("on", p.id==="panel-"+name);});
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+navBtns.forEach(function(b){b.addEventListener("click",function(){showTab(b.dataset.tab);});});
+
+/* ---------- weather preview ---------- */
+var hero=document.getElementById("hero"), rain=document.getElementById("rainlayer");
+for(var i=0;i<46;i++){
+  var d=document.createElement("i");
+  d.style.left=(Math.random()*104-2)+"%";
+  d.style.animationDelay=(Math.random()*1.1)+"s";
+  d.style.animationDuration=(0.75+Math.random()*0.5)+"s";
+  rain.appendChild(d);
+}
+var wxNotes={sun:"晴天圖層預覽 · 出發日天氣尚未進入預報範圍",
+             cloud:"陰天圖層預覽 · 雲朵飄移中",
+             rain:"雨天圖層預覽 · 雨滴落下中"};
+document.querySelectorAll(".wx-switch button").forEach(function(b){
+  b.addEventListener("click",function(){
+    hero.dataset.weather=b.dataset.wx;
+    document.querySelectorAll(".wx-switch button").forEach(function(x){
+      x.setAttribute("aria-pressed", x===b ? "true":"false");});
+    document.getElementById("wxNote").textContent=wxNotes[b.dataset.wx];
+  });
+});
+
+/* ---------- home day cards ---------- */
+var dc=document.getElementById("daycards");
+DAYS.forEach(function(day,idx){
+  var charter=(idx===1||idx===3);
+  var btn=document.createElement("button");
+  btn.type="button"; btn.className="daycard";
+  btn.innerHTML='<span class="daybadge" style="background:'+day.color+'">Day '+(idx+1)+'<br>'+day.date+'</span>'+
+    '<span><h3>'+day.place+' <small style="color:var(--ink2);font-size:13px">'+day.week+'</small></h3>'+
+    '<p>'+day.summary+'</p>'+
+    (charter?'<span class="chip charter">團體包車</span>':'<span class="chip sea">'+(idx===2?"自由行":"郵輪")+'</span>')+
+    '</span>';
+  btn.addEventListener("click",function(){selectDay(idx);showTab("days");});
+  dc.appendChild(btn);
+});
+
+/* ---------- itinerary ---------- */
+var datesEl=document.getElementById("dates"), dayView=document.getElementById("dayView"), curDay=0;
+DAYS.forEach(function(day,idx){
+  var b=document.createElement("button");
+  b.type="button"; b.className="datebtn"; b.setAttribute("aria-pressed", idx===0?"true":"false");
+  b.innerHTML='<span class="d">'+day.date+'</span><span class="w">'+day.week+' · '+day.place+'</span>';
+  b.addEventListener("click",function(){selectDay(idx);});
+  datesEl.appendChild(b);
+});
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function selectDay(idx){
+  curDay=idx;
+  datesEl.querySelectorAll(".datebtn").forEach(function(b,i){b.setAttribute("aria-pressed", i===idx?"true":"false");});
+  var day=DAYS[idx], html="";
+  html+='<div class="day-head"><h3>'+day.date+'（'+day.week+'）'+esc(day.head)+'</h3><p>'+esc(day.headSub)+'</p></div>';
+  html+='<div class="timeline">';
+  day.stops.forEach(function(s){
+    if(s.leg){
+      html+='<div class="leg"><span class="mode'+(s.charter?" charter":"")+'">'+esc(s.leg)+'</span><span>'+esc(s.legNote||"")+'</span></div>';
+    }else{
+      html+='<div class="stop'+(s.anchor?" anchor":"")+'"><h4>'+esc(s.t)+'</h4>';
+      if(s.tags){html+='<div class="meta">'+s.tags.map(function(t){return '<span class="tag '+t[0]+'">'+esc(t[1])+'</span>';}).join("")+'</div>';}
+      if(s.p)html+='<p>'+esc(s.p)+'</p>';
+      html+='</div>';
     }
+  });
+  html+='</div>';
+  html+='<div class="sleep">'+esc(day.sleep)+'</div>';
+  if(day.note)html+='<div class="note">'+esc(day.note)+'</div>';
+  dayView.innerHTML=html;
+}
+selectDay(0);
 
-    function changeDayRelative(delta) {
-      const nextIndex = currentDayIndex + delta;
-      if (nextIndex >= 0 && nextIndex < itineraryData.length) {
-        selectDay(nextIndex);
-        document.getElementById('itinerary').scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }
-    }
+/* ---------- todos ---------- */
+var todoList=document.getElementById("todoList");
+TODOS.forEach(function(t){
+  var div=document.createElement("div"); div.className="todo";
+  div.innerHTML='<button type="button" class="todo-row"><span class="tick" aria-hidden="true"></span>'+
+    '<span class="todo-title">'+esc(t[0])+'</span><span class="chev">▾</span></button>'+
+    '<div class="todo-detail">'+esc(t[1])+
+    '<div style="margin-top:8px"><button type="button" class="btn ghost small mark">標記完成</button></div></div>';
+  var row=div.querySelector(".todo-row"), tick=div.querySelector(".tick"), mark=div.querySelector(".mark");
+  row.addEventListener("click",function(e){
+    if(e.target===tick){toggleDone();}
+    else{div.classList.toggle("open");}
+  });
+  function toggleDone(){
+    div.classList.toggle("done");
+    var done=div.classList.contains("done");
+    tick.textContent=done?"✓":"";
+    mark.textContent=done?"取消完成":"標記完成";
+  }
+  mark.addEventListener("click",toggleDone);
+  todoList.appendChild(div);
+});
 
-    // ------------------------------------------
-    // 5. 出發倒數計時器 (目標：2026-12-28T18:00:00+08:00)
-    // ------------------------------------------
-    function updateCountdown() {
-      const departureTime = new Date('2026-12-28T18:00:00+08:00').getTime();
-      const endTime = new Date('2027-01-01T10:00:00+08:00').getTime();
-      const now = Date.now();
-      const diff = departureTime - now;
-
-      if (diff > 0) {
-        const days = Math.floor(diff / (1000 * 60 * 60 * 24));
-        const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-        const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
-        const secs = Math.floor((diff % (1000 * 60)) / 1000);
-
-        document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
-        document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
-        document.getElementById('cd-mins').textContent = String(mins).padStart(2, '0');
-        document.getElementById('cd-secs').textContent = String(secs).padStart(2, '0');
-      } else if (now <= endTime) {
-        document.getElementById('countdownTitle').textContent = '🚢 正在 MSC 榮耀號跨年航程中！祝旅途愉快！';
-        document.getElementById('cd-days').textContent = 'GO';
-        document.getElementById('cd-hours').textContent = '20';
-        document.getElementById('cd-mins').textContent = '27';
-        document.getElementById('cd-secs').textContent = '🎉';
-      } else {
-        document.getElementById('countdownTitle').textContent = '✨ 2026–2027 跨年郵輪之旅圓滿完成！';
-        document.getElementById('cd-days').textContent = '00';
-        document.getElementById('cd-hours').textContent = '00';
-        document.getElementById('cd-mins').textContent = '00';
-        document.getElementById('cd-secs').textContent = '00';
-      }
-    }
-
-    // ------------------------------------------
-    // 6. 可打勾待辦清單 (Checklist + LocalStorage)
-    // ------------------------------------------
-    const STORAGE_KEY_TODO = 'msc_2026_ehon_todos_v2';
-
-    function loadChecklist() {
-      try {
-        const saved = localStorage.getItem(STORAGE_KEY_TODO);
-        if (saved) {
-          checklistItems = JSON.parse(saved);
-        } else {
-          checklistItems = JSON.parse(JSON.stringify(defaultChecklist));
-        }
-      } catch (e) {
-        checklistItems = JSON.parse(JSON.stringify(defaultChecklist));
-      }
-      renderChecklist();
-    }
-
-    function saveChecklist() {
-      try {
-        localStorage.setItem(STORAGE_KEY_TODO, JSON.stringify(checklistItems));
-      } catch (e) {}
-    }
-
-    function renderChecklist() {
-      const container = document.getElementById('checklistContainer');
-      const total = checklistItems.length;
-      const doneCount = checklistItems.filter(item => item.done).length;
-      const percent = total > 0 ? Math.round((doneCount / total) * 100) : 0;
-
-      document.getElementById('checklistProgressText').textContent = `已完成 ${doneCount} / ${total} 項 (${percent}%)`;
-      document.getElementById('checklistProgressBar').style.width = `${percent}%`;
-
-      const filtered = currentChecklistFilter === 'all'
-        ? checklistItems
-        : checklistItems.filter(item => item.category === currentChecklistFilter);
-
-      const categoryColors = {
-        '證件財務': 'bg-coral',
-        '郵輪生活': 'bg-aqua',
-        '岸上觀光': 'bg-yamabuki'
-      };
-
-      container.innerHTML = filtered.map((item) => {
-        const badgeColor = categoryColors[item.category] || 'bg-wakatake';
-        return `
-          <label class="ehon-box-sm ${item.done ? 'bg-wakatake/40' : 'bg-washi'} p-3 flex items-start gap-3 cursor-pointer select-none">
-            <input
-              type="checkbox"
-              class="ehon-checkbox mt-0.5"
-              ${item.done ? 'checked' : ''}
-              onchange="toggleChecklistItem('${item.id}')"
-            />
-            <div class="flex-1 min-w-0">
-              <div class="flex items-center justify-between gap-1 mb-1">
-                <span class="ehon-pill ${badgeColor} px-2 py-0.2 text-[11px] font-bold">${item.category}</span>
-                <button type="button" onclick="deleteChecklistItem(event, '${item.id}')" class="text-xs px-1.5 py-0.5 rounded hover:bg-coral font-bold" title="刪除此項目">✕</button>
-              </div>
-              <span class="text-xs sm:text-sm font-bold block leading-snug ${item.done ? 'line-through opacity-75' : ''}">${escapeHtml(item.text)}</span>
-            </div>
-          </label>
-        `;
-      }).join('');
-    }
-
-    function toggleChecklistItem(id) {
-      const target = checklistItems.find(item => item.id === id);
-      if (target) {
-        target.done = !target.done;
-        saveChecklist();
-        renderChecklist();
-      }
-    }
-
-    function addChecklistItem(event) {
-      event.preventDefault();
-      const input = document.getElementById('newTodoInput');
-      const category = document.getElementById('newTodoCategory').value;
-      const text = input.value.trim();
-      if (!text) return;
-
-      checklistItems.push({
-        id: 'custom_' + Date.now(),
-        category,
-        text,
-        done: false
-      });
-      input.value = '';
-      saveChecklist();
-      renderChecklist();
-    }
-
-    function deleteChecklistItem(event, id) {
-      event.preventDefault();
-      event.stopPropagation();
-      checklistItems = checklistItems.filter(item => item.id !== id);
-      saveChecklist();
-      renderChecklist();
-    }
-
-    function resetChecklist() {
-      checklistItems = JSON.parse(JSON.stringify(defaultChecklist));
-      saveChecklist();
-      renderChecklist();
-    }
-
-    function filterChecklist(category) {
-      currentChecklistFilter = category;
-      const filters = ['all', '證件財務', '郵輪生活', '岸上觀光'];
-      filters.forEach(f => {
-        const btn = document.getElementById(`filter-${f}`);
-        if (!btn) return;
-        btn.className = (f === category)
-          ? 'ehon-pill bg-yamabuki px-3 py-1 text-xs sm:text-sm font-bold shadow-[2px_2px_0px_#3E3A39]'
-          : 'ehon-pill bg-washi hover:bg-paper px-3 py-1 text-xs sm:text-sm font-bold';
-      });
-      renderChecklist();
-    }
-
-    function escapeHtml(str) {
-      return str.replace(/[&<>"']/g, function(m) {
-        return ({
-          '&': '&amp;',
-          '<': '&lt;',
-          '>': '&gt;',
-          '"': '&quot;',
-          "'": '&#39;'
-        })[m];
-      });
-    }
-
-    // ------------------------------------------
-    // 7. 船班備忘與艙房資訊 LocalStorage 自動記憶
-    // ------------------------------------------
-    const STORAGE_KEY_TRANSPORT = 'msc_2026_ehon_transport_v2';
-    const STORAGE_KEY_CABIN = 'msc_2026_ehon_cabin_v2';
-
-    function saveTransportNote() {
-      try {
-        const val = document.getElementById('customTransportNote').value;
-        localStorage.setItem(STORAGE_KEY_TRANSPORT, val);
-        const badge = document.getElementById('transportSaveBadge');
-        badge.classList.remove('hidden');
-        setTimeout(() => badge.classList.add('hidden'), 1800);
-      } catch (e) {}
-    }
-
-    function saveCabinInfo() {
-      try {
-        const data = {
-          cabinType: document.getElementById('cabinType').value,
-          cabinNumber: document.getElementById('cabinNumber').value,
-          dinnerTime: document.getElementById('dinnerTime').value,
-          musterStation: document.getElementById('musterStation').value
-        };
-        localStorage.setItem(STORAGE_KEY_CABIN, JSON.stringify(data));
-        const badge = document.getElementById('cabinSaveBadge');
-        badge.classList.remove('hidden');
-        setTimeout(() => badge.classList.add('hidden'), 1800);
-      } catch (e) {}
-    }
-
-    function loadPersonalNotes() {
-      try {
-        const savedTransport = localStorage.getItem(STORAGE_KEY_TRANSPORT);
-        if (savedTransport !== null) {
-          document.getElementById('customTransportNote').value = savedTransport;
-        }
-        const savedCabin = localStorage.getItem(STORAGE_KEY_CABIN);
-        if (savedCabin) {
-          const parsed = JSON.parse(savedCabin);
-          if (parsed.cabinType !== undefined) document.getElementById('cabinType').value = parsed.cabinType;
-          if (parsed.cabinNumber !== undefined) document.getElementById('cabinNumber').value = parsed.cabinNumber;
-          if (parsed.dinnerTime !== undefined) document.getElementById('dinnerTime').value = parsed.dinnerTime;
-          if (parsed.musterStation !== undefined) document.getElementById('musterStation').value = parsed.musterStation;
-        }
-      } catch (e) {}
-    }
-
-    // ------------------------------------------
-    // 8. 減少動態效果切換 (Reduced Motion Toggle)
-    // ------------------------------------------
-    let isReducedMotion = false;
-
-    function initReducedMotion() {
-      const mediaQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
-      if (mediaQuery.matches) {
-        setReducedMotionState(true);
-      }
-      mediaQuery.addEventListener('change', (e) => {
-        setReducedMotionState(e.matches);
-      });
-    }
-
-    function toggleReducedMotion() {
-      setReducedMotionState(!isReducedMotion);
-    }
-
-    function setReducedMotionState(reduce) {
-      isReducedMotion = reduce;
-      if (reduce) {
-        document.body.classList.add('reduce-motion');
-        document.getElementById('motionIcon').textContent = '🌿';
-        document.getElementById('motionText').textContent = '減少動態';
-      } else {
-        document.body.classList.remove('reduce-motion');
-        document.getElementById('motionIcon').textContent = '✨';
-        document.getElementById('motionText').textContent = '動態開啟';
-      }
-    }
-
-    // ------------------------------------------
-    // 9. 一鍵下載單一 HTML 檔 & GitHub Pages 教學視窗
-    // ------------------------------------------
-    function openGithubModal() {
-      const modal = document.getElementById('githubModal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-    }
-
-    function closeGithubModal() {
-      const modal = document.getElementById('githubModal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-    }
-
-    function copyGitCommands() {
-      const text = document.getElementById('gitCommandsText').innerText;
-      const tempArea = document.createElement('textarea');
-      tempArea.value = text;
-      document.body.appendChild(tempArea);
-      tempArea.select();
-      document.execCommand('copy');
-      document.body.removeChild(tempArea);
-
-      const btn = document.getElementById('copyGitBtn');
-      btn.textContent = '✓ 已複製指令！';
-      setTimeout(() => {
-        btn.textContent = '📋 複製指令';
-      }, 2000);
-    }
-
-    function downloadSingleHtml() {
-      const fullHtml = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
-      const blob = new Blob([fullHtml], { type: 'text/html;charset=utf-8' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'index.html';
-      document.body.appendChild(a);
-      a.click();
-      document.body.removeChild(a);
-      URL.revokeObjectURL(url);
-    }
-
-    // ------------------------------------------
-    // 10. 頁面初始化啟動
-    // ------------------------------------------
-    window.addEventListener('DOMContentLoaded', () => {
-      initReducedMotion();
-      selectDay(0);
-      loadChecklist();
-      loadPersonalNotes();
-      updateCountdown();
-      setInterval(updateCountdown, 1000);
+/* ---------- expenses ---------- */
+var expenses=[], expList=document.getElementById("expList");
+function fmt(n){return Math.round(n).toLocaleString("zh-TW");}
+function renderExp(){
+  var rate=parseFloat(document.getElementById("fxRate").value)||0, total=0;
+  if(!expenses.length){
+    expList.innerHTML='<div class="empty">還沒有紀錄，出發後把第一筆花費加進來。</div>';
+  }else{
+    expList.innerHTML="";
+    expenses.forEach(function(e,i){
+      var twd=e.cur==="JPY"?e.amt*rate:e.amt; total+=twd;
+      var row=document.createElement("div"); row.className="rowitem";
+      row.innerHTML='<div class="grow"><strong>'+esc(e.name)+'</strong>'+
+        '<div class="sub">'+esc(e.date)+' · '+esc(e.cat)+(e.payer?" · "+esc(e.payer)+" 付":"")+'</div></div>'+
+        '<div style="text-align:right"><strong>'+(e.cur==="JPY"?"¥":"NT$")+" "+fmt(e.amt)+'</strong>'+
+        (e.cur==="JPY"?'<div class="sub">≈ NT$ '+fmt(twd)+'</div>':"")+'</div>'+
+        '<button type="button" class="del" aria-label="刪除這筆">×</button>';
+      row.querySelector(".del").addEventListener("click",function(){expenses.splice(i,1);renderExp();});
+      expList.appendChild(row);
     });
-  </script>
+  }
+  document.getElementById("totalAmt").textContent="NT$ "+fmt(total);
+}
+document.getElementById("fxRate").addEventListener("input",renderExp);
+document.getElementById("expForm").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var amt=parseFloat(document.getElementById("expAmt").value);
+  if(!(amt>0))return;
+  expenses.push({
+    date:document.getElementById("expDate").value,
+    cat:document.getElementById("expCat").value,
+    name:document.getElementById("expName").value.trim(),
+    amt:amt, cur:document.getElementById("expCur").value,
+    payer:document.getElementById("expPayer").value.trim()
+  });
+  ev.target.reset(); renderExp();
+});
+
+/* ---------- wishlist ---------- */
+var filtersEl=document.getElementById("wishFilters"), wishGrid=document.getElementById("wishGrid"), curFilter="全部";
+["全部","景點","美食","購物","宮古島","那霸","石垣島","船上"].forEach(function(f){
+  var b=document.createElement("button"); b.type="button"; b.textContent=f;
+  b.setAttribute("aria-pressed", f==="全部"?"true":"false");
+  b.addEventListener("click",function(){
+    curFilter=f;
+    filtersEl.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed", x===b?"true":"false");});
+    renderWish();
+  });
+  filtersEl.appendChild(b);
+});
+function renderWish(){
+  wishGrid.innerHTML="";
+  var shown=WISHES.filter(function(w){return curFilter==="全部"||w.cat===curFilter||w.area===curFilter;});
+  if(!shown.length){wishGrid.innerHTML='<div class="empty">這個分類還沒有願望，在下方新增一個。</div>';return;}
+  shown.forEach(function(w){
+    var card=document.createElement("div"); card.className="wish";
+    card.innerHTML='<h4>'+esc(w.name)+'</h4><p>'+esc(w.desc)+'</p>'+
+      '<div class="meta" style="margin-bottom:9px"><span class="tag stay">'+esc(w.cat)+'</span> <span class="tag time">'+esc(w.area)+'</span></div>'+
+      '<div class="acts"><button type="button" class="btn small add">加入 '+DAYS[w.day].date+' 行程</button>'+
+      '<button type="button" class="btn ghost small rm">刪除</button></div>';
+    card.querySelector(".add").addEventListener("click",function(){
+      DAYS[w.day].stops.push({leg:"步行／計程車",legNote:"前往願望清單的點"});
+      DAYS[w.day].stops.push({t:w.name,tags:[["stay","願望清單"]],p:w.desc});
+      selectDay(w.day); showTab("days");
+    });
+    card.querySelector(".rm").addEventListener("click",function(){
+      WISHES.splice(WISHES.indexOf(w),1); renderWish();
+    });
+    wishGrid.appendChild(card);
+  });
+}
+renderWish();
+document.getElementById("wishForm").addEventListener("submit",function(ev){
+  ev.preventDefault();
+  var area=document.getElementById("wishArea").value;
+  WISHES.unshift({
+    name:document.getElementById("wishName").value.trim(),
+    cat:document.getElementById("wishCat").value, area:area,
+    desc:"自己新增的願望點。", day:AREA_DAY[area]
+  });
+  ev.target.reset(); curFilter="全部";
+  filtersEl.querySelectorAll("button").forEach(function(x,i){x.setAttribute("aria-pressed", i===0?"true":"false");});
+  renderWish();
+});
+
+/* ---------- download this page as msc.html ---------- */
+document.getElementById("downloadBtn").addEventListener("click",function(){
+  var html="<!doctype html>\n"+document.documentElement.outerHTML;
+  var blob=new Blob([html],{type:"text/html;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob); a.download="msc.html";
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+});
+</script>
 </body>
 </html>
